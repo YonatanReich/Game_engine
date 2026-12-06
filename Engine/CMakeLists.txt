@@ -9,6 +9,8 @@ set(PROJECT_SOURCE_FILES
 	source/Engine.cpp
 	source/Application.h
 	source/Application.cpp
+	source/input/InputManager.h
+	source/input/InputManager.cpp
 )
 
 include_directories(source)
@@ -30,3 +32,5 @@ target_link_libraries(${PROJECT_NAME}
     glfw 
     glew_s
 )
+# glew_s is the static build; without this, linker looks for __imp_ DLL symbols
+target_compile_definitions(${PROJECT_NAME} PUBLIC GLEW_STATIC)

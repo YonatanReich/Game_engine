@@ -1,0 +1,2371 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+      Build started 06/12/2026 16:00:00.
+      
+      Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\4.3.0-rc3\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\4.3.0-rc3\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\4.3.0-rc3\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.73
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/4.3.0-rc3/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link"
+      - "C:/Users/yonat/bin/lld-link.com"
+      - "C:/Users/yonat/bin/lld-link.exe"
+      - "C:/Users/yonat/bin/lld-link"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.com"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.exe"
+      - "C:/Program Files/Git/mingw64/bin/lld-link"
+      - "C:/Program Files/Git/usr/local/bin/lld-link.com"
+      - "C:/Program Files/Git/usr/local/bin/lld-link.exe"
+      - "C:/Program Files/Git/usr/local/bin/lld-link"
+      - "C:/Program Files/Git/usr/bin/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/lld-link"
+      - "C:/Python314/Scripts/lld-link.com"
+      - "C:/Python314/Scripts/lld-link.exe"
+      - "C:/Python314/Scripts/lld-link"
+      - "C:/Python314/lld-link.com"
+      - "C:/Python314/lld-link.exe"
+      - "C:/Python314/lld-link"
+      - "C:/Program Files/Java/jdk-17/bi/lld-link.com"
+      - "C:/Program Files/Java/jdk-17/bi/lld-link.exe"
+      - "C:/Program Files/Java/jdk-17/bi/lld-link"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/lld-link.com"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/lld-link.exe"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/msys64/mingw64/bin/lld-link.com"
+      - "C:/msys64/mingw64/bin/lld-link.exe"
+      - "C:/msys64/mingw64/bin/lld-link"
+      - "C:/mingw64/bin/lld-link.com"
+      - "C:/mingw64/bin/lld-link.exe"
+      - "C:/mingw64/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/lld-link.com"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/lld-link.exe"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/yonat/.dotnet/tools/lld-link.com"
+      - "C:/Users/yonat/.dotnet/tools/lld-link.exe"
+      - "C:/Users/yonat/.dotnet/tools/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/yonat/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/yonat/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/yonat/AppData/Roaming/npm/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/lld-link"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link"
+      - "C:/Program Files/Git/usr/bin/core_perl/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/core_perl/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/core_perl/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/mt"
+      - "C:/Users/yonat/bin/mt.com"
+      - "C:/Users/yonat/bin/mt.exe"
+      - "C:/Users/yonat/bin/mt"
+      - "C:/Program Files/Git/mingw64/bin/mt.com"
+      - "C:/Program Files/Git/mingw64/bin/mt.exe"
+      - "C:/Program Files/Git/mingw64/bin/mt"
+      - "C:/Program Files/Git/usr/local/bin/mt.com"
+      - "C:/Program Files/Git/usr/local/bin/mt.exe"
+      - "C:/Program Files/Git/usr/local/bin/mt"
+      - "C:/Program Files/Git/usr/bin/mt.com"
+      - "C:/Program Files/Git/usr/bin/mt.exe"
+      - "C:/Program Files/Git/usr/bin/mt"
+      - "C:/Python314/Scripts/mt.com"
+      - "C:/Python314/Scripts/mt.exe"
+      - "C:/Python314/Scripts/mt"
+      - "C:/Python314/mt.com"
+      - "C:/Python314/mt.exe"
+      - "C:/Python314/mt"
+      - "C:/Program Files/Java/jdk-17/bi/mt.com"
+      - "C:/Program Files/Java/jdk-17/bi/mt.exe"
+      - "C:/Program Files/Java/jdk-17/bi/mt"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/mt.com"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/mt.exe"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/mt"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mt.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mt.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/msys64/mingw64/bin/mt.com"
+      - "C:/msys64/mingw64/bin/mt.exe"
+      - "C:/msys64/mingw64/bin/mt"
+      - "C:/mingw64/bin/mt.com"
+      - "C:/mingw64/bin/mt.exe"
+      - "C:/mingw64/bin/mt"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/mt.com"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/mt.exe"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files/Docker/Docker/resources/bin/mt.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/mt.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/ProgramData/chocolatey/bin/mt.com"
+      - "C:/ProgramData/chocolatey/bin/mt.exe"
+      - "C:/ProgramData/chocolatey/bin/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/mt"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/yonat/.dotnet/tools/mt.com"
+      - "C:/Users/yonat/.dotnet/tools/mt.exe"
+      - "C:/Users/yonat/.dotnet/tools/mt"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/mt.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/mt.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/mt"
+      - "C:/Users/yonat/AppData/Roaming/npm/mt.com"
+      - "C:/Users/yonat/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/yonat/AppData/Roaming/npm/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/mt"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/mt.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/mt.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/mt"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/mt.com"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/mt.exe"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/mt"
+      - "C:/Program Files/Git/usr/bin/core_perl/mt.com"
+      - "C:/Program Files/Git/usr/bin/core_perl/mt.exe"
+      - "C:/Program Files/Git/usr/bin/core_perl/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+      Build started 06/12/2026 16:00:01.
+      
+      Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\4.3.0-rc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc145.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\4.3.0-rc3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\4.3.0-rc3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:00.67
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/4.3.0-rc3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/"
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/lld-link"
+      - "C:/Users/yonat/bin/lld-link.com"
+      - "C:/Users/yonat/bin/lld-link.exe"
+      - "C:/Users/yonat/bin/lld-link"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.com"
+      - "C:/Program Files/Git/mingw64/bin/lld-link.exe"
+      - "C:/Program Files/Git/mingw64/bin/lld-link"
+      - "C:/Program Files/Git/usr/local/bin/lld-link.com"
+      - "C:/Program Files/Git/usr/local/bin/lld-link.exe"
+      - "C:/Program Files/Git/usr/local/bin/lld-link"
+      - "C:/Program Files/Git/usr/bin/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/lld-link"
+      - "C:/Python314/Scripts/lld-link.com"
+      - "C:/Python314/Scripts/lld-link.exe"
+      - "C:/Python314/Scripts/lld-link"
+      - "C:/Python314/lld-link.com"
+      - "C:/Python314/lld-link.exe"
+      - "C:/Python314/lld-link"
+      - "C:/Program Files/Java/jdk-17/bi/lld-link.com"
+      - "C:/Program Files/Java/jdk-17/bi/lld-link.exe"
+      - "C:/Program Files/Java/jdk-17/bi/lld-link"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/lld-link.com"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/lld-link.exe"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/lld-link"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/msys64/mingw64/bin/lld-link.com"
+      - "C:/msys64/mingw64/bin/lld-link.exe"
+      - "C:/msys64/mingw64/bin/lld-link"
+      - "C:/mingw64/bin/lld-link.com"
+      - "C:/mingw64/bin/lld-link.exe"
+      - "C:/mingw64/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/lld-link.com"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/lld-link.exe"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/ProgramData/chocolatey/bin/lld-link.com"
+      - "C:/ProgramData/chocolatey/bin/lld-link.exe"
+      - "C:/ProgramData/chocolatey/bin/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/lld-link"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/yonat/.dotnet/tools/lld-link.com"
+      - "C:/Users/yonat/.dotnet/tools/lld-link.exe"
+      - "C:/Users/yonat/.dotnet/tools/lld-link"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/lld-link"
+      - "C:/Users/yonat/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/yonat/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/yonat/AppData/Roaming/npm/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/lld-link"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/lld-link.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/lld-link.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/lld-link"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/lld-link"
+      - "C:/Program Files/Git/usr/bin/core_perl/lld-link.com"
+      - "C:/Program Files/Git/usr/bin/core_perl/lld-link.exe"
+      - "C:/Program Files/Git/usr/bin/core_perl/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:583 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC.cmake:556 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/GameEngine/bin/"
+      - "C:/Program Files (x86)/GameEngine/sbin/"
+      - "C:/Program Files (x86)/GameEngine/"
+    searched_directories:
+      - "C:/Users/yonat/bin/rc.com"
+      - "C:/Users/yonat/bin/rc.exe"
+      - "C:/Users/yonat/bin/rc"
+      - "C:/Program Files/Git/mingw64/bin/rc.com"
+      - "C:/Program Files/Git/mingw64/bin/rc.exe"
+      - "C:/Program Files/Git/mingw64/bin/rc"
+      - "C:/Program Files/Git/usr/local/bin/rc.com"
+      - "C:/Program Files/Git/usr/local/bin/rc.exe"
+      - "C:/Program Files/Git/usr/local/bin/rc"
+      - "C:/Program Files/Git/usr/bin/rc.com"
+      - "C:/Program Files/Git/usr/bin/rc.exe"
+      - "C:/Program Files/Git/usr/bin/rc"
+      - "C:/Python314/Scripts/rc.com"
+      - "C:/Python314/Scripts/rc.exe"
+      - "C:/Python314/Scripts/rc"
+      - "C:/Python314/rc.com"
+      - "C:/Python314/rc.exe"
+      - "C:/Python314/rc"
+      - "C:/Program Files/Java/jdk-17/bi/rc.com"
+      - "C:/Program Files/Java/jdk-17/bi/rc.exe"
+      - "C:/Program Files/Java/jdk-17/bi/rc"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/rc.com"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/rc.exe"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/rc"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/rc.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/rc.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/msys64/mingw64/bin/rc.com"
+      - "C:/msys64/mingw64/bin/rc.exe"
+      - "C:/msys64/mingw64/bin/rc"
+      - "C:/mingw64/bin/rc.com"
+      - "C:/mingw64/bin/rc.exe"
+      - "C:/mingw64/bin/rc"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/rc.com"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/rc.exe"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files/Docker/Docker/resources/bin/rc.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/rc.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/ProgramData/chocolatey/bin/rc.com"
+      - "C:/ProgramData/chocolatey/bin/rc.exe"
+      - "C:/ProgramData/chocolatey/bin/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/rc"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/yonat/.dotnet/tools/rc.com"
+      - "C:/Users/yonat/.dotnet/tools/rc.exe"
+      - "C:/Users/yonat/.dotnet/tools/rc"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/rc.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/rc.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/rc"
+      - "C:/Users/yonat/AppData/Roaming/npm/rc.com"
+      - "C:/Users/yonat/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/yonat/AppData/Roaming/npm/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/rc"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/rc.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/rc.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/rc"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/rc.com"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/rc.exe"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/rc"
+      - "C:/Program Files/Git/usr/bin/core_perl/rc.com"
+      - "C:/Program Files/Git/usr/bin/core_perl/rc.exe"
+      - "C:/Program Files/Git/usr/bin/core_perl/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/GameEngine/bin/rc.com"
+      - "C:/Program Files (x86)/GameEngine/bin/rc.exe"
+      - "C:/Program Files (x86)/GameEngine/bin/rc"
+      - "C:/Program Files (x86)/GameEngine/sbin/rc.com"
+      - "C:/Program Files (x86)/GameEngine/sbin/rc.exe"
+      - "C:/Program Files (x86)/GameEngine/sbin/rc"
+      - "C:/Program Files (x86)/GameEngine/rc.com"
+      - "C:/Program Files (x86)/GameEngine/rc.exe"
+      - "C:/Program Files (x86)/GameEngine/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/GameEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/GameEngine"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-003vuw"
+      binary: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-003vuw"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-003vuw'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f11c0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+        Build started 06/12/2026 16:00:02.
+        
+        Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-003vuw\\cmTC_f11c0.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-003vuw\\Debug\\".
+          Creating directory "cmTC_f11c0.dir\\Debug\\cmTC_f11c0.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_f11c0.dir\\Debug\\cmTC_f11c0.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f11c0.dir\\Debug\\cmTC_f11c0.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f11c0.dir\\Debug\\\\" /Fd"cmTC_f11c0.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f11c0.dir\\Debug\\\\" /Fd"cmTC_f11c0.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-003vuw\\Debug\\cmTC_f11c0.exe" /INCREMENTAL /ILK:"cmTC_f11c0.dir\\Debug\\cmTC_f11c0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-003vuw/Debug/cmTC_f11c0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-003vuw/Debug/cmTC_f11c0.lib" /MACHINE:X64  /machine:x64 cmTC_f11c0.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_f11c0.vcxproj -> C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-003vuw\\Debug\\cmTC_f11c0.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_f11c0.dir\\Debug\\cmTC_f11c0.tlog\\unsuccessfulbuild".
+          Touching "cmTC_f11c0.dir\\Debug\\cmTC_f11c0.tlog\\cmTC_f11c0.lastbuildstate".
+        Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-003vuw\\cmTC_f11c0.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.71
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36260.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-gbnj7z"
+      binary: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-gbnj7z"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-gbnj7z'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c6b01.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+        Build started 06/12/2026 16:00:03.
+        
+        Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gbnj7z\\cmTC_c6b01.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gbnj7z\\Debug\\".
+          Creating directory "cmTC_c6b01.dir\\Debug\\cmTC_c6b01.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_c6b01.dir\\Debug\\cmTC_c6b01.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_c6b01.dir\\Debug\\cmTC_c6b01.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_c6b01.dir\\Debug\\\\" /Fd"cmTC_c6b01.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GR /std:c++17 /Fo"cmTC_c6b01.dir\\Debug\\\\" /Fd"cmTC_c6b01.dir\\Debug\\vc145.pdb" /external:W3 /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gbnj7z\\Debug\\cmTC_c6b01.exe" /INCREMENTAL /ILK:"cmTC_c6b01.dir\\Debug\\cmTC_c6b01.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-gbnj7z/Debug/cmTC_c6b01.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-gbnj7z/Debug/cmTC_c6b01.lib" /MACHINE:X64  /machine:x64 cmTC_c6b01.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_c6b01.vcxproj -> C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gbnj7z\\Debug\\cmTC_c6b01.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_c6b01.dir\\Debug\\cmTC_c6b01.tlog\\unsuccessfulbuild".
+          Touching "cmTC_c6b01.dir\\Debug\\cmTC_c6b01.tlog\\cmTC_c6b01.lastbuildstate".
+        Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-gbnj7z\\cmTC_c6b01.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:00.75
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.51.36260.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "Engine/thirdparty/glfw-3.4/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-xoynkf"
+      binary: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-xoynkf"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/Engine/thirdparty/glfw-3.4/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-xoynkf'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f48f6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+        Build started 06/12/2026 16:00:05.
+        
+        Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\cmTC_f48f6.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\Debug\\".
+          Creating directory "cmTC_f48f6.dir\\Debug\\cmTC_f48f6.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_f48f6.dir\\Debug\\cmTC_f48f6.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_f48f6.dir\\Debug\\cmTC_f48f6.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f48f6.dir\\Debug\\\\" /Fd"cmTC_f48f6.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_f48f6.dir\\Debug\\\\" /Fd"cmTC_f48f6.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\src.c"
+          src.c
+        C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\cmTC_f48f6.vcxproj]
+        Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\cmTC_f48f6.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\cmTC_f48f6.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xoynkf\\cmTC_f48f6.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.37
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "Engine/thirdparty/glfw-3.4/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-d2w6zt"
+      binary: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-d2w6zt"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/Engine/thirdparty/glfw-3.4/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-d2w6zt'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_83e0d.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+        Build started 06/12/2026 16:00:05.
+        
+        Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\cmTC_83e0d.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\Debug\\".
+          Creating directory "cmTC_83e0d.dir\\Debug\\cmTC_83e0d.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_83e0d.dir\\Debug\\cmTC_83e0d.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_83e0d.dir\\Debug\\cmTC_83e0d.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_83e0d.dir\\Debug\\\\" /Fd"cmTC_83e0d.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_83e0d.dir\\Debug\\\\" /Fd"cmTC_83e0d.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\Debug\\cmTC_83e0d.exe" /INCREMENTAL /ILK:"cmTC_83e0d.dir\\Debug\\cmTC_83e0d.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-d2w6zt/Debug/cmTC_83e0d.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-d2w6zt/Debug/cmTC_83e0d.lib" /MACHINE:X64  /machine:x64 cmTC_83e0d.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\cmTC_83e0d.vcxproj]
+        Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\cmTC_83e0d.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\cmTC_83e0d.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-d2w6zt\\cmTC_83e0d.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.54
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "Engine/thirdparty/glfw-3.4/CMakeLists.txt:60 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-le4tuf"
+      binary: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-le4tuf"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MODULE_PATH: "C:/Users/yonat/Desktop/Personal software projects/Game_engine/Engine/thirdparty/glfw-3.4/CMake/modules"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-le4tuf'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_610f0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=18.0 /v:n
+        MSBuild version 18.11.1-1.26513.3+940033be3 for .NET Framework
+        Build started 06/12/2026 16:00:06.
+        
+        Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\cmTC_610f0.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\Debug\\".
+          Creating directory "cmTC_610f0.dir\\Debug\\cmTC_610f0.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_610f0.dir\\Debug\\cmTC_610f0.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_610f0.dir\\Debug\\cmTC_610f0.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_610f0.dir\\Debug\\\\" /Fd"cmTC_610f0.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.51.36260 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_610f0.dir\\Debug\\\\" /Fd"cmTC_610f0.dir\\Debug\\vc145.pdb" /external:W3 /TC /errorReport:queue "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\VC\\Tools\\MSVC\\14.51.36231\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\Debug\\cmTC_610f0.exe" /INCREMENTAL /ILK:"cmTC_610f0.dir\\Debug\\cmTC_610f0.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-le4tuf/Debug/cmTC_610f0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/CMakeFiles/CMakeScratch/TryCompile-le4tuf/Debug/cmTC_610f0.lib" /MACHINE:X64  /machine:x64 cmTC_610f0.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\cmTC_610f0.vcxproj]
+        Done Building Project "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\cmTC_610f0.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\cmTC_610f0.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\Users\\yonat\\Desktop\\Personal software projects\\Game_engine\\build\\CMakeFiles\\CMakeScratch\\TryCompile-le4tuf\\cmTC_610f0.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:00.52
+        
+      exitCode: 1
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindDoxygen.cmake:770 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.3/Modules/FindDoxygen.cmake:955 (_Doxygen_find_doxygen)"
+      - "Engine/thirdparty/glfw-3.4/docs/CMakeLists.txt:35 (find_package)"
+    mode: "program"
+    variable: "DOXYGEN_EXECUTABLE"
+    description: "Doxygen documentation generation tool (https://www.doxygen.nl)"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "doxygen"
+    candidate_directories:
+      - "C:/Users/yonat/bin/"
+      - "C:/Program Files/Git/mingw64/bin/"
+      - "C:/Program Files/Git/usr/local/bin/"
+      - "C:/Program Files/Git/usr/bin/"
+      - "C:/Python314/Scripts/"
+      - "C:/Python314/"
+      - "C:/Program Files/Java/jdk-17/bi/"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Program Files/dotnet/"
+      - "C:/msys64/mingw64/bin/"
+      - "C:/mingw64/bin/"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/Program Files/nodejs/"
+      - "C:/ProgramData/chocolatey/bin/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/yonat/.dotnet/tools/"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/"
+      - "C:/Users/yonat/AppData/Roaming/npm/"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/"
+      - "C:/Program Files/Git/usr/bin/core_perl/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/GameEngine/bin/"
+      - "C:/Program Files (x86)/GameEngine/sbin/"
+      - "C:/Program Files (x86)/GameEngine/"
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/Applications/Doxygen.app/Contents/Resources/"
+      - "/Applications/Doxygen.app/Contents/MacOS/"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/"
+    searched_directories:
+      - "C:/Users/yonat/bin/doxygen.com"
+      - "C:/Users/yonat/bin/doxygen.exe"
+      - "C:/Users/yonat/bin/doxygen"
+      - "C:/Program Files/Git/mingw64/bin/doxygen.com"
+      - "C:/Program Files/Git/mingw64/bin/doxygen.exe"
+      - "C:/Program Files/Git/mingw64/bin/doxygen"
+      - "C:/Program Files/Git/usr/local/bin/doxygen.com"
+      - "C:/Program Files/Git/usr/local/bin/doxygen.exe"
+      - "C:/Program Files/Git/usr/local/bin/doxygen"
+      - "C:/Program Files/Git/usr/bin/doxygen.com"
+      - "C:/Program Files/Git/usr/bin/doxygen.exe"
+      - "C:/Program Files/Git/usr/bin/doxygen"
+      - "C:/Python314/Scripts/doxygen.com"
+      - "C:/Python314/Scripts/doxygen.exe"
+      - "C:/Python314/Scripts/doxygen"
+      - "C:/Python314/doxygen.com"
+      - "C:/Python314/doxygen.exe"
+      - "C:/Python314/doxygen"
+      - "C:/Program Files/Java/jdk-17/bi/doxygen.com"
+      - "C:/Program Files/Java/jdk-17/bi/doxygen.exe"
+      - "C:/Program Files/Java/jdk-17/bi/doxygen"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/doxygen.com"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/doxygen.exe"
+      - "C:/Users/yonat/Desktop/Personal software projects/Game_engine/.\"/doxygen"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/doxygen.com"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/doxygen.exe"
+      - "C:/Program Files/Common Files/Oracle/Java/javapath/doxygen"
+      - "C:/Windows/System32/doxygen.com"
+      - "C:/Windows/System32/doxygen.exe"
+      - "C:/Windows/System32/doxygen"
+      - "C:/Windows/doxygen.com"
+      - "C:/Windows/doxygen.exe"
+      - "C:/Windows/doxygen"
+      - "C:/Windows/System32/wbem/doxygen.com"
+      - "C:/Windows/System32/wbem/doxygen.exe"
+      - "C:/Windows/System32/wbem/doxygen"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/doxygen"
+      - "C:/Windows/System32/OpenSSH/doxygen.com"
+      - "C:/Windows/System32/OpenSSH/doxygen.exe"
+      - "C:/Windows/System32/OpenSSH/doxygen"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/doxygen"
+      - "C:/Program Files/dotnet/doxygen.com"
+      - "C:/Program Files/dotnet/doxygen.exe"
+      - "C:/Program Files/dotnet/doxygen"
+      - "C:/msys64/mingw64/bin/doxygen.com"
+      - "C:/msys64/mingw64/bin/doxygen.exe"
+      - "C:/msys64/mingw64/bin/doxygen"
+      - "C:/mingw64/bin/doxygen.com"
+      - "C:/mingw64/bin/doxygen.exe"
+      - "C:/mingw64/bin/doxygen"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/doxygen.com"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/doxygen.exe"
+      - "C:/Program Files/Microsoft SQL Server/150/Tools/Binn/doxygen"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/doxygen.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/doxygen.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/doxygen"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/doxygen.com"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/doxygen.exe"
+      - "C:/Users/yonat/Downloads/apache-ant-1.10.13/bin/doxygen"
+      - "C:/Program Files/Git/cmd/doxygen.com"
+      - "C:/Program Files/Git/cmd/doxygen.exe"
+      - "C:/Program Files/Git/cmd/doxygen"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/doxygen"
+      - "C:/Program Files/Docker/Docker/resources/bin/doxygen.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/doxygen.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/doxygen"
+      - "C:/Program Files/nodejs/doxygen.com"
+      - "C:/Program Files/nodejs/doxygen.exe"
+      - "C:/Program Files/nodejs/doxygen"
+      - "C:/ProgramData/chocolatey/bin/doxygen.com"
+      - "C:/ProgramData/chocolatey/bin/doxygen.exe"
+      - "C:/ProgramData/chocolatey/bin/doxygen"
+      - "C:/Program Files/CMake/bin/doxygen.com"
+      - "C:/Program Files/CMake/bin/doxygen.exe"
+      - "C:/Program Files/CMake/bin/doxygen"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/doxygen.com"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/doxygen.exe"
+      - "C:/Program Files/Microsoft SQL Server/170/Tools/Binn/doxygen"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/doxygen.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/doxygen.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/Scripts/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python38/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/doxygen"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Microsoft/WindowsApps/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Microsoft VS Code/bin/doxygen"
+      - "C:/Users/yonat/.dotnet/tools/doxygen.com"
+      - "C:/Users/yonat/.dotnet/tools/doxygen.exe"
+      - "C:/Users/yonat/.dotnet/tools/doxygen"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/doxygen.com"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/doxygen.exe"
+      - "C:/Program Files/JetBrains/IntelliJ IDEA 2024.1.1/bin/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Python/Python311/Scripts/doxygen"
+      - "C:/Users/yonat/AppData/Roaming/npm/doxygen.com"
+      - "C:/Users/yonat/AppData/Roaming/npm/doxygen.exe"
+      - "C:/Users/yonat/AppData/Roaming/npm/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/cursor/resources/app/bin/doxygen"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/doxygen.com"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/doxygen.exe"
+      - "C:/Users/yonat/AppData/Local/Programs/Antigravity/bin/doxygen"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/doxygen.com"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/doxygen.exe"
+      - "C:/Program Files/Git/usr/bin/vendor_perl/doxygen"
+      - "C:/Program Files/Git/usr/bin/core_perl/doxygen.com"
+      - "C:/Program Files/Git/usr/bin/core_perl/doxygen.exe"
+      - "C:/Program Files/Git/usr/bin/core_perl/doxygen"
+      - "C:/Program Files/bin/doxygen.com"
+      - "C:/Program Files/bin/doxygen.exe"
+      - "C:/Program Files/bin/doxygen"
+      - "C:/Program Files/sbin/doxygen.com"
+      - "C:/Program Files/sbin/doxygen.exe"
+      - "C:/Program Files/sbin/doxygen"
+      - "C:/Program Files/doxygen.com"
+      - "C:/Program Files/doxygen.exe"
+      - "C:/Program Files/doxygen"
+      - "C:/Program Files (x86)/bin/doxygen.com"
+      - "C:/Program Files (x86)/bin/doxygen.exe"
+      - "C:/Program Files (x86)/bin/doxygen"
+      - "C:/Program Files (x86)/sbin/doxygen.com"
+      - "C:/Program Files (x86)/sbin/doxygen.exe"
+      - "C:/Program Files (x86)/sbin/doxygen"
+      - "C:/Program Files (x86)/doxygen.com"
+      - "C:/Program Files (x86)/doxygen.exe"
+      - "C:/Program Files (x86)/doxygen"
+      - "C:/Program Files/CMake/bin/doxygen.com"
+      - "C:/Program Files/CMake/bin/doxygen.exe"
+      - "C:/Program Files/CMake/bin/doxygen"
+      - "C:/Program Files/CMake/sbin/doxygen.com"
+      - "C:/Program Files/CMake/sbin/doxygen.exe"
+      - "C:/Program Files/CMake/sbin/doxygen"
+      - "C:/Program Files/CMake/doxygen.com"
+      - "C:/Program Files/CMake/doxygen.exe"
+      - "C:/Program Files/CMake/doxygen"
+      - "C:/Program Files (x86)/GameEngine/bin/doxygen.com"
+      - "C:/Program Files (x86)/GameEngine/bin/doxygen.exe"
+      - "C:/Program Files (x86)/GameEngine/bin/doxygen"
+      - "C:/Program Files (x86)/GameEngine/sbin/doxygen.com"
+      - "C:/Program Files (x86)/GameEngine/sbin/doxygen.exe"
+      - "C:/Program Files (x86)/GameEngine/sbin/doxygen"
+      - "C:/Program Files (x86)/GameEngine/doxygen.com"
+      - "C:/Program Files (x86)/GameEngine/doxygen.exe"
+      - "C:/Program Files (x86)/GameEngine/doxygen"
+      - "/REGISTRY-NOTFOUND/bin/doxygen.com"
+      - "/REGISTRY-NOTFOUND/bin/doxygen.exe"
+      - "/REGISTRY-NOTFOUND/bin/doxygen"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen.com"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen.exe"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen.com"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen.exe"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen.com"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen.exe"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen.com"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen.exe"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\local\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Program Files\\Git\\mingw64\\bin"
+        - "C:\\Program Files\\Git\\usr\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Python314\\Scripts"
+        - "C:\\Python314"
+        - "C:\\Program Files\\Java\\jdk-17\\bi"
+        - ".\""
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\Windows\\System32\\OpenSSH"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0"
+        - "C:\\WINDOWS\\System32\\OpenSSH"
+        - "C:\\Program Files\\dotnet"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\mingw64\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn"
+        - "C:\\Users\\yonat\\Downloads\\apache-ant-1.10.13\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\Program Files\\nodejs"
+        - "C:\\ProgramData\\chocolatey\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python38"
+        - "C:\\msys64\\mingw64\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311"
+        - "C:\\Users\\yonat\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2024.1.1\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+        - "C:\\Users\\yonat\\AppData\\Roaming\\npm"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\yonat\\bin"
+        - "C:\\Users\\yonat\\AppData\\Local\\Programs\\Antigravity\\bin"
+        - "C:\\Users\\yonat\\.dotnet\\tools"
+        - "C:\\Program Files\\Git\\usr\\bin\\vendor_perl"
+        - "C:\\Program Files\\Git\\usr\\bin\\core_perl"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/GameEngine"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/GameEngine"
+...
