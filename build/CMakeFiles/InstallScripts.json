@@ -1,0 +1,12 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/cmake_install.cmake",
+		"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/cmake_install.cmake",
+		"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/glfw_build/cmake_install.cmake",
+		"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/glfw_build/src/cmake_install.cmake",
+		"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/glfw_build/docs/cmake_install.cmake",
+		"C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/glew_build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

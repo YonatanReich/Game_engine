@@ -6,14 +6,16 @@ project (GameEngine)
 
 set(PROJECT_SOURCE_FILES
 source/main.cpp
+source/Game.h
+source/Game.cpp
 )
 
 # Add the application
 include_directories(source)
-add_executable(${PROJECT_NAME} ${PROJECT_SOURCE_FILES})
+add_executable(${PROJECT_NAME} ${PROJECT_SOURCE_FILES} "source/Game.h" "source/Game.cpp")
 
 add_subdirectory(Engine "${CMAKE_CURRENT_BINARY_DIR}/engine_build")
-
+include_directories(engine/source)
 # Link engine lib
 
 target_link_libraries(${PROJECT_NAME}
