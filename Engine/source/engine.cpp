@@ -99,4 +99,7 @@ namespace my_eng {
 	InputManager& Engine::GetInputManager(){
 		return my_inputManager;
 }
+	GraphicsAPI& Engine::GetGraphicsAPI() {
+		return my_graphicsAPI;
+	}
 }

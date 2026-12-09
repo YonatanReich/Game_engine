@@ -1,5 +1,6 @@
 #pragma once
 #include "input/InputManager.h"
+#include "graphics/GraphicsAPI.h"
 #include <memory>
 #include <chrono>
 
@@ -43,11 +44,13 @@ namespace my_eng
 		void SetApplication(Application* app);
 		Application* GetApplication();
 		InputManager& GetInputManager();
+		GraphicsAPI& GetGraphicsAPI();
 
 	private:
 		std::unique_ptr<Application> my_application;
 		std::chrono::steady_clock::time_point my_lastTimePoint;
 		GLFWwindow* my_window = nullptr;
 		InputManager my_inputManager;
+		GraphicsAPI my_graphicsAPI;
 	};
 }

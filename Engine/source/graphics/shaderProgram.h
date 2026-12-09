@@ -1,0 +1,25 @@
+#pragma once
+#include <GL/glew.h>
+#include <string>
+#include <unordered_map>
+
+namespace my_eng {
+	class ShaderProgram {
+	public:
+		//RAII pattern constrcution, to avoid copying or double deletion of a shader object to avoid crashes
+		ShaderProgram() = delete;
+		ShaderProgram(const ShaderProgram&) = delete;
+		ShaderProgram& operator=(const ShaderProgram&) = delete;
+		explicit ShaderProgram(GLuint shaderProgramID);
+		~ShaderProgram();
+
+		void Bind();
+		GLint GetUniformLocation(const std::string& name);
+		void SetUniform(const std::string&, float val);
+
+
+	private:
+		GLuint my_ShaderProgID = 0;
+	    std::unordered_map<std::string, GLint> my_uniformLocCache;
+	};
+}
