@@ -1,5 +1,7 @@
 #include <graphics/GraphicsAPI.h>
 #include <graphics/ShaderProgram.h>
+#include "render/Material.h"
+
 #include <iostream>
 namespace my_eng {
 
@@ -57,4 +59,43 @@ namespace my_eng {
     void GraphicsAPI::BindShaderProgram(ShaderProgram* shaderProg) {
         shaderProg->Bind();
     }
+
+    void GraphicsAPI::BindMaterial(Material* material) {
+        if (material) {
+            material->Bind();
+        }
+    }
+
+    // Uploads vertex data to a new GPU buffer (VBO) and returns its ID.
+    // vertices: raw floats for all vertices, back to back. The buffer doesn't
+    //           know their layout; that is set later with glVertexAttribPointer.
+    // The caller owns the buffer and must free it with glDeleteBuffers.
+    GLuint CreateVertexBuffer(const std::vector<float>& vertices) {
+        GLuint VBO = 0;
+        glGenBuffers(1, &VBO);
+        glBindBuffer(GL_ARRAY_BUFFER, VBO);
+        // Size is in bytes. GL_STATIC_DRAW: uploaded once, drawn many times.
+        glBufferData(GL_ARRAY_BUFFER, vertices.size() * sizeof(float), vertices.data(), GL_STATIC_DRAW);
+        glBindBuffer(GL_ARRAY_BUFFER, 0);
+
+        return VBO;
+    }
+
+    // Uploads index data to a new GPU buffer (EBO) and returns its ID.
+    // indices: which vertices form each triangle, 3 per triangle. They are
+    //          32-bit, so draw with GL_UNSIGNED_INT.
+    // The caller owns the buffer and must free it with glDeleteBuffers.
+    // Call with no VAO bound: the EBO binding is stored in the VAO, so this
+    // would replace the bound VAO's EBO and then detach it.
+    GLuint CreateIndexBuffer(const std::vector<uint32_t>& indices) {
+        GLuint EBO = 0;
+        glGenBuffers(1, &EBO);
+        glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, EBO);
+        glBufferData(GL_ELEMENT_ARRAY_BUFFER, indices.size() * sizeof(uint32_t), indices.data(), GL_STATIC_DRAW);
+        glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, 0);
+
+        return EBO;
+    }
+
+
   }
