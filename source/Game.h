@@ -6,4 +6,7 @@ public:
 	bool Init() override;
 	void update(float deltaTime) override;
 	void Destroy() override;
+
+private:
+	my_eng::Material my_mat;
 };

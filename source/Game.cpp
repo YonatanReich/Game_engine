@@ -30,6 +30,7 @@ bool Game::Init(){
 
     auto& graphicsAPI = my_eng::Engine::getInstance().GetGraphicsAPI();
     auto shaderProgram = graphicsAPI.CreateShaderProgram(vertexShaderSource, fragmentShaderSource);
+    my_mat.SetShaderProgram(shaderProgram);
 	return true;
 }
 
