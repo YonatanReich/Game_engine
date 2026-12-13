@@ -1,6 +1,7 @@
 #include <graphics/GraphicsAPI.h>
 #include <graphics/ShaderProgram.h>
 #include "render/Material.h"
+#include"render/Mesh.h"
 
 #include <iostream>
 namespace my_eng {
@@ -70,7 +71,7 @@ namespace my_eng {
     // vertices: raw floats for all vertices, back to back. The buffer doesn't
     //           know their layout; that is set later with glVertexAttribPointer.
     // The caller owns the buffer and must free it with glDeleteBuffers.
-    GLuint CreateVertexBuffer(const std::vector<float>& vertices) {
+    GLuint GraphicsAPI::CreateVertexBuffer(const std::vector<float>& vertices) {
         GLuint VBO = 0;
         glGenBuffers(1, &VBO);
         glBindBuffer(GL_ARRAY_BUFFER, VBO);
@@ -87,7 +88,7 @@ namespace my_eng {
     // The caller owns the buffer and must free it with glDeleteBuffers.
     // Call with no VAO bound: the EBO binding is stored in the VAO, so this
     // would replace the bound VAO's EBO and then detach it.
-    GLuint CreateIndexBuffer(const std::vector<uint32_t>& indices) {
+    GLuint GraphicsAPI::CreateIndexBuffer(const std::vector<uint32_t>& indices) {
         GLuint EBO = 0;
         glGenBuffers(1, &EBO);
         glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, EBO);
@@ -97,5 +98,22 @@ namespace my_eng {
         return EBO;
     }
 
+    void GraphicsAPI::BindMesh(Mesh* mesh) {
+        if (mesh) {
+            mesh->Bind();
+        }
+    }
+    void GraphicsAPI::DrawMesh(Mesh* mesh) {
+        if (mesh) {
+            mesh->Draw();
+        }
+    }
+
+    void GraphicsAPI::SetClearColor(float r, float g, float b, float a) {
+        glClearColor(r, g, b, a);
+    }
+    void  GraphicsAPI::ClearBuffers() {
+        glClear(GL_COLOR_BUFFER_BIT);
+    }
 
   }

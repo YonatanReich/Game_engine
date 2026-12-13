@@ -1,6 +1,7 @@
 #pragma once
 #include "input/InputManager.h"
 #include "graphics/GraphicsAPI.h"
+#include"render/RenderQueue.h"
 #include <memory>
 #include <chrono>
 
@@ -45,6 +46,7 @@ namespace my_eng
 		Application* GetApplication();
 		InputManager& GetInputManager();
 		GraphicsAPI& GetGraphicsAPI();
+		RenderQueue& GetRenderQueue();
 
 	private:
 		std::unique_ptr<Application> my_application;
@@ -52,5 +54,6 @@ namespace my_eng
 		GLFWwindow* my_window = nullptr;
 		InputManager my_inputManager;
 		GraphicsAPI my_graphicsAPI;
+		RenderQueue my_renderQueue;
 	};
 }

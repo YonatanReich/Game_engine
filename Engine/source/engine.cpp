@@ -72,8 +72,12 @@ namespace my_eng {
 			//Update 
 			auto now = std::chrono::high_resolution_clock::now();
 			float deltaTime = std::chrono::duration<float>(now - my_lastTimePoint).count();
+			my_lastTimePoint = std::chrono::high_resolution_clock::now();
 			my_application->update(deltaTime);
 			//Render
+			my_graphicsAPI.SetClearColor(1.0f, 1.0f, 1.0f, 1.0f);
+			my_graphicsAPI.ClearBuffers();
+			my_renderQueue.Draw(my_graphicsAPI);
 			glfwSwapBuffers(my_window);
 		}
 
@@ -102,4 +106,10 @@ namespace my_eng {
 	GraphicsAPI& Engine::GetGraphicsAPI() {
 		return my_graphicsAPI;
 	}
+
+	RenderQueue& Engine::GetRenderQueue() {
+		return my_renderQueue;
+	}
+
+
 }

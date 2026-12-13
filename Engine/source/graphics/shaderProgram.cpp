@@ -26,4 +26,9 @@ namespace my_eng {
 		auto loc = GetUniformLocation(name);
 		glUniform1f(loc, val);
 	}
+
+	void ShaderProgram::SetUniform(const std::string& name, float v0, float v1) {
+		auto loc = GetUniformLocation(name);
+		glUniform2f(loc, v0, v1);
+	}
 }
