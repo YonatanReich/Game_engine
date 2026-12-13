@@ -7,7 +7,7 @@ int main() {
 	//Pass the game to the engine
 	engine.SetApplication(game);
 	//Initalize and run the game
-	if (engine.Init(1200,720)) {
+	if (engine.Init(2000,1440)) {
 		engine.Run();
 	}
 

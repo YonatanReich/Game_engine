@@ -10,6 +10,7 @@ namespace my_eng {
 		//Sets the shader that defines our material
 		void SetShaderProgram(const std::shared_ptr<ShaderProgram>& shaderProgram);
 		void SetParams(const std::string& name, float val);
+		void SetParams(const std::string& name, float v0, float v1);
 		//Binds the shader and sets the uniforms
 		void Bind();
 
@@ -17,5 +18,6 @@ namespace my_eng {
 	private:
 		std::shared_ptr<ShaderProgram> my_shaderProg;
 		std::unordered_map<std::string, float> my_numericParams;
+		std::unordered_map<std::string, std::pair<float, float>> my_numericPairParams;
 	};
 }
