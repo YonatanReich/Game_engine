@@ -2,9 +2,11 @@
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![Status](https://img.shields.io/badge/status-work%20in%20progress-orange?style=for-the-badge)
 
 Welcome to my OpenGL game engine! This project is a work in progress.
+<p align="center">
+  <img src="https://media.tenor.com/D2IoxRqL7jsAAAAi/tired-work.gif" alt="Tired" width="200">
+</p>
 
 ## Goal
 
@@ -19,7 +21,8 @@ The engine is in early development. I'm currently working on **scene management*
 ## Roadmap
 
 I'm aiming for a first working version by **mid-January 2027**.
-![Tired](https://media.tenor.com/D2IoxRqL7jsAAAAi/tired-work.gif)
+
+
 
 ## Tech stack
 
