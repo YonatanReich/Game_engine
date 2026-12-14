@@ -21,6 +21,10 @@ set(PROJECT_SOURCE_FILES
 	source/render/Mesh.cpp
 	source/render/RenderQueue.h
 	source/render/RenderQueue.cpp
+	source/Scene/GameObject.h
+	source/Scene/GameObject.cpp
+	source/Scene/Scene.h
+	source/Scene/Scene.cpp
 )
 
 include_directories(source)
