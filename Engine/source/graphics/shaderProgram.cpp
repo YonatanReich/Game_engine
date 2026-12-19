@@ -1,5 +1,5 @@
 #include "graphics/ShaderProgram.h"
-
+#include<glm/gtc/type_ptr.hpp>
 namespace my_eng {
 
 	ShaderProgram::ShaderProgram(GLuint shaderProgramID) : my_ShaderProgID(shaderProgramID) {}
@@ -31,4 +31,10 @@ namespace my_eng {
 		auto loc = GetUniformLocation(name);
 		glUniform2f(loc, v0, v1);
 	}
+	// send a 4x4 matrix to a mat4 uniform in our shader
+	void ShaderProgram::SetUniform(const std::string& name, const glm::mat4& mat) {
+		auto loc = GetUniformLocation(name);
+		glUniformMatrix4fv(loc, 1, GL_FALSE, glm::value_ptr(mat));
+	}
+
 }

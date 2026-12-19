@@ -31,5 +31,8 @@ namespace my_eng {
 
 	}
 
+	ShaderProgram* Material::GetShaderProgram() {
+		return my_shaderProg.get();
+	}
 
 }

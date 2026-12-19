@@ -93,10 +93,10 @@ namespace my_eng {
 
 	void Mesh::Draw() {
 		if (my_indexCount > 0) {
-			glDrawElements(GL_TRIANGLES, my_indexCount, GL_UNSIGNED_INT, 0);
+			glDrawElements(GL_TRIANGLES, static_cast<GLsizei>(my_indexCount), GL_UNSIGNED_INT, 0);
 		}
 		else {
-			glDrawArrays(GL_TRIANGLES, 0, my_vertexCount);
+			glDrawArrays(GL_TRIANGLES, 0, static_cast<GLsizei>(my_vertexCount));
 		}
 	}
 }

@@ -35,7 +35,6 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/glfw_build/cmake_install.cmake")
-  include("C:/Users/yonat/Desktop/Personal software projects/Game_engine/build/engine_build/glew_build/cmake_install.cmake")
 
 endif()
 

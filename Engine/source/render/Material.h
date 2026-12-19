@@ -13,7 +13,7 @@ namespace my_eng {
 		void SetParams(const std::string& name, float v0, float v1);
 		//Binds the shader and sets the uniforms
 		void Bind();
-
+		ShaderProgram* GetShaderProgram();
 
 	private:
 		std::shared_ptr<ShaderProgram> my_shaderProg;

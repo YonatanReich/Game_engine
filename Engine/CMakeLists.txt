@@ -11,8 +11,8 @@ set(PROJECT_SOURCE_FILES
 	source/Application.cpp
 	source/input/InputManager.h
 	source/input/InputManager.cpp
-	source/graphics/shaderProgram.h
-	source/graphics/shaderProgram.cpp
+	source/graphics/ShaderProgram.h
+	source/graphics/ShaderProgram.cpp
 	source/graphics/GraphicsAPI.h
 	source/graphics/GraphicsAPI.cpp
 	source/render/Material.h
@@ -25,6 +25,12 @@ set(PROJECT_SOURCE_FILES
 	source/Scene/GameObject.cpp
 	source/Scene/Scene.h
 	source/Scene/Scene.cpp
+	source/Scene/Component.h
+	source/Scene/Component.cpp
+	source/Scene/components/MeshComponent.h
+	source/Scene/components/MeshComponent.cpp
+	source/Scene/components/CameraComponent.h
+	source/Scene/components/CameraComponent.cpp
 )
 
 include_directories(source)
