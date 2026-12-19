@@ -2,7 +2,7 @@
 #include <GL/glew.h>
 #include <string>
 #include <unordered_map>
-
+#include <glm/mat4x4.hpp>
 namespace my_eng {
 	class ShaderProgram {
 	public:
@@ -17,7 +17,7 @@ namespace my_eng {
 		GLint GetUniformLocation(const std::string& name);
 		void SetUniform(const std::string&, float val);
 		void SetUniform(const std::string& name, float v0, float v1);
-
+		void SetUniform(const std::string& name, const glm::mat4& mat);
 
 	private:
 		GLuint my_ShaderProgID = 0;

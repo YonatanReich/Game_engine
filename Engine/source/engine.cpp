@@ -3,6 +3,8 @@
 #include<GL/glew.h> // must come before glfw3.h
 #include<GLFW/glfw3.h>
 #include <iostream>
+#include "Scene/Component.h"
+#include"Scene/components/CameraComponent.h"
 
 namespace my_eng {
 
@@ -77,7 +79,25 @@ namespace my_eng {
 			//Render
 			my_graphicsAPI.SetClearColor(1.0f, 1.0f, 1.0f, 1.0f);
 			my_graphicsAPI.ClearBuffers();
-			my_renderQueue.Draw(my_graphicsAPI);
+
+			//Update the Camera
+			CameraData camData;
+			int width;
+			int height;
+			glfwGetWindowSize(my_window, &width, &height);
+			float aspect = static_cast<float>(width) / static_cast<float>(height);
+			if (my_curScene) {
+				if (auto camObj = my_curScene->GetMainCamera()) {
+					//We will implement logic for camera matrix update here
+					auto camComp = camObj->GetComponent<CameraComponent>();
+					if (camComp) {
+						camData.viewMatrix = camComp->GetViewMatrix();
+						camData.projMatrix = camComp->GetProjectionMatrix(aspect);
+					}
+				}
+			}
+
+			my_renderQueue.Draw(my_graphicsAPI, camData);
 			glfwSwapBuffers(my_window);
 		}
 
@@ -111,5 +131,11 @@ namespace my_eng {
 		return my_renderQueue;
 	}
 
+	void Engine::SetScene(Scene* scene) {
+		my_curScene.reset(scene);
+	}
+	Scene* Engine::GetScene() {
+		return my_curScene.get();
+	}
 
 }

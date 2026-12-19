@@ -2,6 +2,7 @@
 #include "input/InputManager.h"
 #include "graphics/GraphicsAPI.h"
 #include"render/RenderQueue.h"
+#include"Scene/Scene.h"
 #include <memory>
 #include <chrono>
 
@@ -47,6 +48,9 @@ namespace my_eng
 		InputManager& GetInputManager();
 		GraphicsAPI& GetGraphicsAPI();
 		RenderQueue& GetRenderQueue();
+		//Scene functions
+		void SetScene(Scene* scene);
+		Scene* GetScene();
 
 	private:
 		std::unique_ptr<Application> my_application;
@@ -55,5 +59,6 @@ namespace my_eng
 		InputManager my_inputManager;
 		GraphicsAPI my_graphicsAPI;
 		RenderQueue my_renderQueue;
+		std::unique_ptr<Scene> my_curScene;
 	};
 }

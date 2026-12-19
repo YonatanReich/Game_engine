@@ -11,3 +11,6 @@
 #include"render/RenderQueue.h"
 #include"Scene/GameObject.h"
 #include"Scene/Scene.h"
+#include"Scene/Component.h"
+#include"Scene/components/MeshComponent.h"
+#include"Scene/components/CameraComponent.h"

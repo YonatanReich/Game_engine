@@ -2,6 +2,9 @@
 #include<string>
 #include<vector>
 #include<memory>
+#include<glm/vec3.hpp>
+#include<glm/mat4x4.hpp>
+#include"Scene/Component.h"
 namespace my_eng {
 	//A general object class that is in the scene, every object in view will inherit this class
 	class GameObject {
@@ -12,7 +15,35 @@ namespace my_eng {
 		void SetName(const std::string& name);
 		GameObject* GetParent();
 		void MarkForDestrcution();
+		//Component handling
+		void AddComponent(Component* component);
+		//Check If the component is an acceptable child class of component class
+		template<typename T, typename = typename std::enable_if_t<std::is_base_of_v<Component, T>>>
+		T* GetComponent(){
+			//
+			size_t typeId = Component::StaticTypeId<T>();
+			for (auto& component : my_components) {
+				if (component->GetTypeId() == typeId) {
+					return static_cast<T*>(component.get());
+				}
+			}
+			return nullptr;
+		}
+
+
 		bool IsAlive() const;
+
+		const glm::vec3& GetPos() const;
+		void SetPos(const glm::vec3& pos);
+
+		const glm::vec3& GetRot() const;
+		void SetRot(const glm::vec3& rot);
+
+		const glm::vec3& GetScale() const;
+		void SetScale(const glm::vec3& posscale);
+
+		glm::mat4 GetLocalTransform() const;
+		glm::mat4 GetWorldTransform() const;
 
 	protected:
 		GameObject() = default;
@@ -21,7 +52,11 @@ namespace my_eng {
 		std::string my_name;
 		GameObject* my_parent = nullptr;
 		std::vector<std::unique_ptr<GameObject>> my_children;
+		std::vector<std::unique_ptr<Component>> my_components;
 		bool my_isAlive = true;
+		glm::vec3 my_position = glm::vec3(0.0f);
+		glm::vec3 my_rotation = glm::vec3(0.0f);
+		glm::vec3 my_scale = glm::vec3(1.0f);
 
 		friend class Scene;
 	};
