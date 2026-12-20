@@ -1,5 +1,6 @@
 #pragma once
 #include <array>
+#include<glm/vec2.hpp>
 namespace my_eng {
 	class InputManager {
 	private:
@@ -29,8 +30,22 @@ namespace my_eng {
 		void SetKeyPressed(int key, bool pressed);
 		bool IsKeyPressed(int key);
 
+		void SetMouseButtunPressed(int button, bool pressed);
+		bool IsMouseButtonPressed(int button);
+
+		void setMousePosOld(const glm::vec2& oldPos);
+		const glm::vec2& GetMousePosOld() const;
+
+		void setMousePosNew(const glm::vec2& oldPos);
+		const glm::vec2& GetMousePosNew() const;
+
 	private:
 		std::array<bool, 256> my_keys = { false };
+		//Mouse controls fields
+		std::array<bool, 16> my_mouseKeys = { false };
+		glm::vec2 my_mousePosOld = glm::vec2(0.0f);
+		glm::vec2 my_mousePosNew = glm::vec2(0.0f);
+
 		//Define the engine class as a friend class so it has access to our construcor
 		friend class Engine;
 

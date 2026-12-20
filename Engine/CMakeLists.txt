@@ -31,6 +31,8 @@ set(PROJECT_SOURCE_FILES
 	source/Scene/components/MeshComponent.cpp
 	source/Scene/components/CameraComponent.h
 	source/Scene/components/CameraComponent.cpp
+	source/Scene/components/PlayerControllerComponent.h
+	source/Scene/components/PlayerControllerComponent.cpp
 )
 
 include_directories(source)

@@ -8,7 +8,7 @@ bool Game::Init(){
 	auto camera = my_scene->CreateGameObject("Camera");
 	camera->AddComponent(new my_eng::CameraComponent());
 	camera->SetPos(glm::vec3(0.0f, 0.0f, 2.0f));
-
+	camera->AddComponent(new::my_eng::playerControllerComponent());
 	my_scene->SetMainCamera(camera);
 
     my_scene->CreateGameObject<TestObject>("TestObject");
