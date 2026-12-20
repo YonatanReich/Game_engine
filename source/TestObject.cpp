@@ -75,21 +75,5 @@ TestObject::TestObject() {
 
 void TestObject::Update(float deltaTime) {
     my_eng::GameObject::Update(deltaTime);
-    auto position = GetPos();
-    auto& input = my_eng::Engine::getInstance().GetInputManager();
-    if (input.IsKeyPressed(GLFW_KEY_A)) {
-        position.x -= 0.001f;
-    }
-    else if (input.IsKeyPressed(GLFW_KEY_D)) {
-        position.x += 0.001f;
-    }
 
-    if (input.IsKeyPressed(GLFW_KEY_S)) {
-       position.y -= 0.001f;
-    }
-    else if (input.IsKeyPressed(GLFW_KEY_W)) {
-        position.y += 0.001f;
-    }
-    SetPos(position);
-    
 }

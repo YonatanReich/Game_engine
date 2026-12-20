@@ -19,6 +19,23 @@ namespace my_eng {
 		}
 	}
 
+	void mouseButtonCalback(GLFWwindow* window, int button, int action, int) {
+		auto& InputManager = my_eng::Engine::getInstance().GetInputManager();
+		if (action == GLFW_PRESS) {
+			InputManager.SetMouseButtunPressed(button, true);
+		}
+		if (action == GLFW_RELEASE) {
+			InputManager.SetMouseButtunPressed(button, false);
+		}
+	}
+
+	void cursorPosCallback(GLFWwindow* window, double xPos, double yPos) {
+		auto& InputManager = my_eng::Engine::getInstance().GetInputManager();
+		// Old pos is advanced once per frame in Run(), so several events per frame accumulate
+		glm::vec2 curPos(static_cast<float>(xPos), static_cast<float>(yPos));
+		InputManager.setMousePosNew(curPos);
+	}
+
 	Engine& Engine::getInstance() {
 		static Engine instance;
 		return instance;
@@ -47,8 +64,10 @@ namespace my_eng {
 			glfwTerminate();
 			return false;
 		}
-
+		//register Keyboard, cursor and curser pos functions
 		glfwSetKeyCallback(my_window, keyCallBack);
+		glfwSetMouseButtonCallback(my_window, mouseButtonCalback);
+		glfwSetCursorPosCallback(my_window, cursorPosCallback);
 
 		glfwMakeContextCurrent(my_window);
 
@@ -99,6 +118,9 @@ namespace my_eng {
 
 			my_renderQueue.Draw(my_graphicsAPI, camData);
 			glfwSwapBuffers(my_window);
+
+			//Update the poisiton of the cursor
+			my_inputManager.setMousePosOld(my_inputManager.GetMousePosNew());
 		}
 
 	}

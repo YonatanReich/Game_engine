@@ -14,4 +14,32 @@ namespace my_eng {
 		}
 		return my_keys[key];
 	}
+
+	void InputManager::SetMouseButtunPressed(int button, bool pressed) {
+		if (button < 0 || button >= static_cast<int>(my_mouseKeys.size())) {
+			return;
+		}
+		my_mouseKeys[button] = pressed;
+	}
+	bool InputManager::IsMouseButtonPressed(int button) {
+		if (button < 0 || button >= static_cast<int>(my_mouseKeys.size())) {
+			return false;
+		}
+		return my_mouseKeys[button];
+	}
+
+	void  InputManager::setMousePosOld(const glm::vec2& oldPos) {
+		my_mousePosOld = oldPos;
+	}
+	const glm::vec2& InputManager::GetMousePosOld() const {
+		return my_mousePosOld;
+	}
+
+	void  InputManager::setMousePosNew(const glm::vec2& newPos) {
+		my_mousePosNew = newPos;
+	}
+	const glm::vec2& InputManager::GetMousePosNew() const {
+		return my_mousePosNew;
+	}
+
 }
