@@ -1,5 +1,6 @@
 #include "graphics/ShaderProgram.h"
 #include<glm/gtc/type_ptr.hpp>
+#include <graphics/Texture.h>
 namespace my_eng {
 
 	ShaderProgram::ShaderProgram(GLuint shaderProgramID) : my_ShaderProgID(shaderProgramID) {}
@@ -10,6 +11,7 @@ namespace my_eng {
 
 	void ShaderProgram::Bind() {
 		glUseProgram(my_ShaderProgID);
+		my_curTextureUnit = 0;
 	}
 
 	GLint ShaderProgram::GetUniformLocation(const std::string& name) {
@@ -20,6 +22,7 @@ namespace my_eng {
 		}
 		GLint location = glGetUniformLocation(my_ShaderProgID, name.c_str());
 		my_uniformLocCache[name] = location;
+		return location;
 	}
 
 	void ShaderProgram::SetUniform(const std::string& name, float val) {
@@ -36,5 +39,14 @@ namespace my_eng {
 		auto loc = GetUniformLocation(name);
 		glUniformMatrix4fv(loc, 1, GL_FALSE, glm::value_ptr(mat));
 	}
+
+	void ShaderProgram::SetTexture(const std::string& name, Texture* texture) {
+		auto loc = GetUniformLocation(name);
+		glActiveTexture(GL_TEXTURE0 + my_curTextureUnit);
+		glBindTexture(GL_TEXTURE_2D, texture->GetID());
+		glUniform1i(loc, my_curTextureUnit);
+		++my_curTextureUnit;
+	}
+
 
 }

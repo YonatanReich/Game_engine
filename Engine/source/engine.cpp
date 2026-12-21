@@ -153,6 +153,11 @@ namespace my_eng {
 		return my_renderQueue;
 	}
 
+	FileSystem& Engine::GetFileSys() {
+		return my_fileSys;
+	}
+
+
 	void Engine::SetScene(Scene* scene) {
 		my_curScene.reset(scene);
 	}

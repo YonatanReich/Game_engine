@@ -6,6 +6,7 @@
 #include "graphics/ShaderProgram.h"
 #include "graphics/GraphicsAPI.h"
 #include "graphics/VertexLayout.h"
+#include "graphics/Texture.h"
 #include "render/Material.h"
 #include "render/Mesh.h"
 #include "render/RenderQueue.h"
@@ -15,3 +16,4 @@
 #include "Scene/components/MeshComponent.h"
 #include "Scene/components/CameraComponent.h"
 #include "Scene/components/PlayerControllerComponent.h"
+#include "io/FileSystem.h"

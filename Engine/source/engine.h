@@ -5,6 +5,7 @@
 #include"Scene/Scene.h"
 #include <memory>
 #include <chrono>
+#include "io/FileSystem.h"
 
 struct GLFWwindow;
 
@@ -48,6 +49,9 @@ namespace my_eng
 		InputManager& GetInputManager();
 		GraphicsAPI& GetGraphicsAPI();
 		RenderQueue& GetRenderQueue();
+		FileSystem& GetFileSys();
+
+
 		//Scene functions
 		void SetScene(Scene* scene);
 		Scene* GetScene();
@@ -60,5 +64,6 @@ namespace my_eng
 		GraphicsAPI my_graphicsAPI;
 		RenderQueue my_renderQueue;
 		std::unique_ptr<Scene> my_curScene;
+		FileSystem my_fileSys;
 	};
 }
