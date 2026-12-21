@@ -76,7 +76,7 @@ namespace my_eng {
 			glfwTerminate();
 			return false;
 		}
-
+		my_graphicsAPI.Init();
 		return my_application->Init();
 	}
 
@@ -152,6 +152,11 @@ namespace my_eng {
 	RenderQueue& Engine::GetRenderQueue() {
 		return my_renderQueue;
 	}
+
+	FileSystem& Engine::GetFileSys() {
+		return my_fileSys;
+	}
+
 
 	void Engine::SetScene(Scene* scene) {
 		my_curScene.reset(scene);

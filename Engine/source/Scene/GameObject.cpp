@@ -1,5 +1,6 @@
 #include "Scene/GameObject.h"
 #include<glm/gtc/matrix_transform.hpp>
+#include <glm/gtc/quaternion.hpp>
 namespace my_eng{
 		void GameObject::Update(float deltaTime) {
 
@@ -47,10 +48,10 @@ namespace my_eng{
 			my_position = pos;
 		}
 
-		const glm::vec3& GameObject::GetRot() const {
+		const glm::quat& GameObject::GetRot() const {
 			return my_rotation;
 		}
-		void GameObject::SetRot(const glm::vec3& rot) {
+		void GameObject::SetRot(const glm::quat& rot) {
 			my_rotation = rot;
 		}
 
@@ -66,9 +67,7 @@ namespace my_eng{
 			//Apply translation
 			mat = glm::translate(mat, my_position);
 			//Apply rotation
-			mat = glm::rotate(mat, my_rotation.x, glm::vec3(1.0f, 0.0f, 0.0f)); //X-axis Rotation
-			mat = glm::rotate(mat, my_rotation.y, glm::vec3(0.0f, 1.0f, 0.0f)); //Y-axis Rotation
-			mat = glm::rotate(mat, my_rotation.z, glm::vec3(0.0f, 0.0f, 1.0f)); //Z-axis Rotation
+			mat = mat * glm::mat4_cast(my_rotation);
 
 			//Scale
 

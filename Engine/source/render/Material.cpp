@@ -1,5 +1,6 @@
 #include "render/Material.h"
 #include "graphics/ShaderProgram.h"
+#include "graphics/Texture.h"
 namespace my_eng {
 
 	void Material::SetShaderProgram(const std::shared_ptr<ShaderProgram>&shaderProgram) {
@@ -29,10 +30,19 @@ namespace my_eng {
 			my_shaderProg->SetUniform(pair.first, pair.second.first, pair.second.second);
 		}
 
+		for (const auto& param : my_textures) {
+			my_shaderProg->SetTexture(param.first, param.second.get());
+		}
+
 	}
 
 	ShaderProgram* Material::GetShaderProgram() {
 		return my_shaderProg.get();
 	}
+
+	void Material::setParam(const std::string& name, const std::shared_ptr<Texture> texture) {
+		my_textures[name] = texture;
+	}
+
 
 }

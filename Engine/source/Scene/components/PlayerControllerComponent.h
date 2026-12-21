@@ -8,7 +8,7 @@ namespace my_eng {
 		void Update(float deltaTime) override;
 
 	private:
-		float my_sensitivity = 0.3f; // radians per pixel
-		float my_moveSpeed = 0.3f;
+		float my_sensitivity = 0.6f; // radians per pixel
+		float my_moveSpeed = 0.6f;
 	};
 }

@@ -16,23 +16,26 @@ namespace my_eng {
 			float deltaY = newPos.y - oldPos.y;
 
 			// rotation around Y axis
-			// mouse delta is already per-frame, so no deltaTime here
-			rot.y -= deltaX * my_sensitivity * deltaTime;
-
+			float yAngle = -deltaX * my_sensitivity * deltaTime;
+			glm::quat yRot = glm::angleAxis(yAngle, glm::vec3(0.0f, 1.0f, 0.0f));
+			
 			// Rotation around X axis
-
-			rot.x -= deltaY * my_sensitivity * deltaTime;
+			float XAngle = -deltaY * my_sensitivity * deltaTime;
+			glm::vec3 right = rot * glm::vec3(1.0f, 0.0f, 0.0f);
+			glm::quat xRot = glm::angleAxis(XAngle, right);
+			
+			glm::quat deltaRot = yRot * xRot;
+			rot = glm::normalize(deltaRot * rot);
+	
 			my_owner->SetRot(rot);
 		}
-		glm::mat4 rotMat(1.0f);
-		rotMat = glm::rotate(rotMat, rot.x, glm::vec3(1.0f, 0.0f, 0.0f)); //X-axis Rotation
-		rotMat = glm::rotate(rotMat, rot.y, glm::vec3(0.0f, 1.0f, 0.0f)); //Y-axis Rotation
-		rotMat = glm::rotate(rotMat, rot.z, glm::vec3(0.0f, 0.0f, 1.0f)); //Z-axis Rotation
+
+		
 		
 		//work out which way the camera is facing after it has been rotated
-		glm::vec3 front = glm::normalize(glm::vec3(rotMat * glm::vec4(0.0f, 0.0f, -1.0f, 0.0f)));
+		glm::vec3 front = rot * glm::vec3(0.0f,0.0f,-1.0f);
 
-		glm::vec3 right = glm::normalize(glm::vec3(rotMat * glm::vec4(1.0f, 0.0f, 0.0f, 0.0f)));
+		glm::vec3 right = rot * glm::vec3(1.0f, 0.0f, 0.0f);
 
 		auto pos = my_owner->GetPos();
         //Left/ right Movement

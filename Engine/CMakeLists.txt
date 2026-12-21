@@ -3,6 +3,12 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 project(Engine)
+set(ASSETS_DIR "${CMAKE_SOURCE_DIR}/assets")
+
+configure_file(
+	${PROJECT_SOURCE_DIR}/config.h.in
+	${PROJECT_BINARY_DIR}/config.h
+)
 
 set(PROJECT_SOURCE_FILES
 	source/Engine.h
@@ -15,6 +21,8 @@ set(PROJECT_SOURCE_FILES
 	source/graphics/ShaderProgram.cpp
 	source/graphics/GraphicsAPI.h
 	source/graphics/GraphicsAPI.cpp
+	source/graphics/Texture.h
+	source/graphics/Texture.cpp
 	source/render/Material.h
 	source/render/Material.cpp
 	source/render/Mesh.h
@@ -33,6 +41,9 @@ set(PROJECT_SOURCE_FILES
 	source/Scene/components/CameraComponent.cpp
 	source/Scene/components/PlayerControllerComponent.h
 	source/Scene/components/PlayerControllerComponent.cpp
+	source/io/FileSystem.h
+	source/io/FileSystem.cpp
+	
 )
 
 include_directories(source)
@@ -52,11 +63,17 @@ include_directories(thirdparty/glew/include)
 set_property(TARGET glew_s PROPERTY FOLDER GLEW)
 set_property(TARGET glew PROPERTY FOLDER GLEW)
 
+
+#ADD std_Image
+include_directories(thirdparty/stb_image)
+
 # PUBLIC so the game target sees glew/glm headers via eng.h
 target_include_directories(${PROJECT_NAME} PUBLIC
 	${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/glew/include
 	${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/glm
 )
+
+target_include_directories(${PROJECT_NAME} PRIVATE ${PROJECT_BINARY_DIR})
 
 # Link all thirdparty libraries
 target_link_libraries(${PROJECT_NAME} 
@@ -65,3 +82,10 @@ target_link_libraries(${PROJECT_NAME}
 )
 # glew_s is the static build; without this, linker looks for __imp_ DLL symbols
 target_compile_definitions(${PROJECT_NAME} PUBLIC GLEW_STATIC)
+
+add_custom_command(TARGET ${PROJECT_NAME} POST_BUILD
+COMMAND ${CMAKE_COMMAND} -E copy_directory
+${ASSETS_DIR}
+${CMAKE_BINARY_DIR}/assets
+)
+

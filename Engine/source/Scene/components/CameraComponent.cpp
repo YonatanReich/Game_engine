@@ -7,7 +7,15 @@ namespace my_eng {
 	}
 
 	glm::mat4 CameraComponent::GetViewMatrix() const {
-		return glm::inverse(my_owner->GetWorldTransform());
+		glm::mat4 mat = glm::mat4(1.0f);
+		mat = glm::mat4_cast(my_owner->GetRot());
+		mat = glm::translate(mat, my_owner->GetPos());
+		mat[3] = glm::vec4(my_owner->GetPos(), 1.0f);
+		
+		if (my_owner->GetParent()) {
+			mat = my_owner->GetParent()->GetWorldTransform() * mat;
+		}
+		return glm::inverse(mat);
 	}
 	glm::mat4 CameraComponent::GetProjectionMatrix(float aspect) const {
 		return glm::perspective(glm::radians(my_fov), aspect, my_nearPlane, my_farPlane);
