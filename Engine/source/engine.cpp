@@ -76,7 +76,7 @@ namespace my_eng {
 			glfwTerminate();
 			return false;
 		}
-
+		my_graphicsAPI.Init();
 		return my_application->Init();
 	}
 

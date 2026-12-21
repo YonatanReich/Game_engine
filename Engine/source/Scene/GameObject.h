@@ -5,6 +5,8 @@
 #include<glm/vec3.hpp>
 #include<glm/mat4x4.hpp>
 #include"Scene/Component.h"
+#include <glm/gtc/quaternion.hpp>
+
 namespace my_eng {
 	//A general object class that is in the scene, every object in view will inherit this class
 	class GameObject {
@@ -36,8 +38,8 @@ namespace my_eng {
 		const glm::vec3& GetPos() const;
 		void SetPos(const glm::vec3& pos);
 
-		const glm::vec3& GetRot() const;
-		void SetRot(const glm::vec3& rot);
+		const glm::quat& GetRot() const;
+		void SetRot(const glm::quat& rot);
 
 		const glm::vec3& GetScale() const;
 		void SetScale(const glm::vec3& posscale);
@@ -55,7 +57,7 @@ namespace my_eng {
 		std::vector<std::unique_ptr<Component>> my_components;
 		bool my_isAlive = true;
 		glm::vec3 my_position = glm::vec3(0.0f);
-		glm::vec3 my_rotation = glm::vec3(0.0f);
+		glm::quat my_rotation = glm::vec3(0.0f,0.0f,0.0f);
 		glm::vec3 my_scale = glm::vec3(1.0f);
 
 		friend class Scene;
