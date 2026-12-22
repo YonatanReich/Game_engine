@@ -67,10 +67,15 @@ set_property(TARGET glew PROPERTY FOLDER GLEW)
 #ADD std_Image
 include_directories(thirdparty/stb_image)
 
+#include Json lib
+include_directories(thirdparty/json)
+include_directories(thirdparty/cgltf)
+
 # PUBLIC so the game target sees glew/glm headers via eng.h
 target_include_directories(${PROJECT_NAME} PUBLIC
 	${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/glew/include
 	${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/glm
+	${CMAKE_CURRENT_SOURCE_DIR}/thirdparty/json
 )
 
 target_include_directories(${PROJECT_NAME} PRIVATE ${PROJECT_BINARY_DIR})

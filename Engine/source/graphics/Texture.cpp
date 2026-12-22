@@ -1,9 +1,24 @@
 #include "graphics/Texture.h"
-
+#include <Engine.h>
+#define STB_IMAGE_IMPLEMENTATION
+#include <stb_image.h>
+#include <iostream>
 namespace my_eng {
 	Texture::Texture(int width, int height, int numChannels, unsigned char* data) :
 		my_width(width), my_height(height), my_numOfChannels(numChannels)
 	{
+		Init(width, height, numChannels, data);
+	}
+	Texture::~Texture(){
+		if (my_textureID > 0) {
+			glDeleteTextures(1, &my_textureID);
+		}
+		}
+	GLuint Texture::GetID() const {
+		return my_textureID;
+	}
+
+	void Texture::Init(int width, int height, int numChannels, unsigned char* data) {
 		glGenTextures(1, &my_textureID);
 		glBindTexture(GL_TEXTURE_2D, my_textureID);
 		GLenum fmt = numChannels == 4 ? GL_RGBA : numChannels == 3 ? GL_RGB : GL_RED;
@@ -15,15 +30,23 @@ namespace my_eng {
 		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_REPEAT);
 		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_LINEAR);
 		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
+	}
+	std::shared_ptr<Texture> Texture::Load(const std::string& path) {
+		int W, H, numChannels;
+		auto& fs = Engine::getInstance().GetFileSys();
+		auto fullPath = fs.GetAssetsFolder() / path;
+		if (!std::filesystem::exists(fullPath)) {
+			return nullptr;
+		}
+		std::shared_ptr<Texture> result;
+		unsigned char* data = stbi_load(fullPath.string().c_str(), &W, &H, &numChannels, 0);
+		if (data) {
+			result = std::make_shared<my_eng::Texture>(W, H, numChannels, data);
+			std::cout << "Image loaded" << "\n";
+			stbi_image_free(data);
+		}
+		return result;
+	}
 
 
-	}
-	Texture::~Texture(){
-		if (my_textureID > 0) {
-			glDeleteTextures(1, &my_textureID);
-		}
-		}
-	GLuint Texture::GetID() const {
-		return my_textureID;
-	}
 }
