@@ -8,6 +8,10 @@ namespace my_eng {
 		GLuint size; // number of components
 		GLuint type; // Type of  data (e.g GL_Float, string etc)
 		uint32_t offset; //Byter offset from start of vertex;
+		//Fixed locations for vertex data
+		static constexpr int posIndex = 0;
+		static constexpr int colorIndex = 1;
+		static constexpr int UVIndex = 2;
 	};
 	//Struct that holds a list of vertex elements
 	struct VertexLayout {

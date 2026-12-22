@@ -8,7 +8,7 @@
 #include <unistd.h>
 #include <limits.h>
 #endif
-
+#include<fstream>
 namespace my_eng {
     // Returns the folder containing the running executable (with trailing separator),
     // used as the base path for loading assets regardless of the working directory.
@@ -45,4 +45,35 @@ namespace my_eng {
 
         return std::filesystem::weakly_canonical(GetExecFolder() / "assets");
 	}
+
+    std::vector<char> FileSystem::LoadFile(const std::filesystem::path& path) {
+        //Open the file for reading, without translation, at the end of the file
+        std::ifstream file(path, std::ios::binary | std::ios::ate);
+        if (!file.is_open()) {
+            return {};
+        }
+        //Tellg gets size from start to cur pos in bytes, and were at the end, so we just get the size of the file
+        auto size = file.tellg();
+        //Go back to the start
+        file.seekg(0);
+        std::vector<char> buffer(size);
+        //Read the file into the buffer, return an empty vector if the read fails
+        if (!file.read(buffer.data(), size)) {
+            return {};
+        }
+        return buffer;
+    }
+    //Function that simply calls the loadFile function with a spesfic asset in mind
+    std::vector<char> FileSystem::LoadAssetFile(const std::string& relativePath) {
+        return LoadFile(GetAssetsFolder() / relativePath);
+    }
+    //Get asset file as a string, for shader loading
+    std::string FileSystem::LoadAssetFileText(const std::string& relativePath) {
+        auto buf = LoadAssetFile(relativePath);
+        return std::string(buf.begin(), buf.end());
+    }
+
+
+
+
 }

@@ -10,12 +10,14 @@ namespace my_eng {
 	public:
 		//Sets the shader that defines our material
 		void SetShaderProgram(const std::shared_ptr<ShaderProgram>& shaderProgram);
-		void SetParams(const std::string& name, float val);
+		void SetParam(const std::string& name, float val);
 		void SetParams(const std::string& name, float v0, float v1);
 		void setParam(const std::string& name, const std::shared_ptr<Texture> texture);
 		//Binds the shader and sets the uniforms
 		void Bind();
 		ShaderProgram* GetShaderProgram();
+
+		static std::shared_ptr<Material> Load(const std::string& path);
 
 	private:
 		std::shared_ptr<ShaderProgram> my_shaderProg;
