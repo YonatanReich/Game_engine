@@ -15,6 +15,7 @@ set(PROJECT_SOURCE_FILES
 	source/Engine.cpp
 	source/Application.h
 	source/Application.cpp
+	source/Common.h
 	source/input/InputManager.h
 	source/input/InputManager.cpp
 	source/graphics/ShaderProgram.h
@@ -41,6 +42,7 @@ set(PROJECT_SOURCE_FILES
 	source/Scene/components/CameraComponent.cpp
 	source/Scene/components/PlayerControllerComponent.h
 	source/Scene/components/PlayerControllerComponent.cpp
+	source/Scene/components/LightComponent.cpp
 	source/io/FileSystem.h
 	source/io/FileSystem.cpp
 	

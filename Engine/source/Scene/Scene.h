@@ -3,6 +3,7 @@
 #include<vector>
 #include<string>
 #include<memory>
+#include "Common.h"
 namespace my_eng{
 	class GameObject;
 	class Scene {
@@ -21,9 +22,15 @@ namespace my_eng{
 			return obj;
 		}
 
+		std::vector<LightData> CollectLights();
+
+	private:
+		void CollectLightRecurse(GameObject* obj, std::vector<LightData>& out);
+
 
 	private:
 		std::vector<std::unique_ptr<GameObject>> my_objects;
 		GameObject* my_mainCamera = nullptr;
+
 };
 }

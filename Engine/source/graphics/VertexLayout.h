@@ -12,6 +12,7 @@ namespace my_eng {
 		static constexpr int posIndex = 0;
 		static constexpr int colorIndex = 1;
 		static constexpr int UVIndex = 2;
+		static constexpr int normalIndex = 3;
 	};
 	//Struct that holds a list of vertex elements
 	struct VertexLayout {

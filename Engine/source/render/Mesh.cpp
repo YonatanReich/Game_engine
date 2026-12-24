@@ -164,7 +164,7 @@ namespace my_eng {
 				// vertLayout describes how the interleaved vertex buffer is organised.
 				// accessors[] remembers, per attribute slot, where to read that attribute's data from.
 				VertexLayout vertLayout;
-				cgltf_accessor* accessors[3] = { nullptr, nullptr, nullptr };
+				cgltf_accessor* accessors[4] = { nullptr, nullptr, nullptr, nullptr };
 
 				// Go over the attributes of this primitive (position, normal, color, uv, ...)
 				for (cgltf_size ai = 0; ai < primitive.attributes_count; ++ai) {
@@ -200,6 +200,12 @@ namespace my_eng {
 						}
 						accessors[VertexElement::UVIndex] = acc;
 						elem.index = VertexElement::UVIndex;
+						elem.size = 3;
+					}break;
+					case cgltf_attribute_type_normal: {
+						
+						accessors[VertexElement::normalIndex] = acc;
+						elem.index = VertexElement::normalIndex;
 						elem.size = 3;
 					}break;
 					default:
@@ -271,4 +277,84 @@ namespace my_eng {
 		cgltf_free(data);
 		return result;
 	}
+
+	 std::shared_ptr<Mesh> Mesh::Createcube() {
+		std::vector<float> vertices = {
+			//Front face
+			0.5f, 0.5f, 0.5f, 1.0f, 0.0f, 0.0f,  1.0f, 1.0f, 0.0f, 0.0f, 1.0f,
+			-0.5f, 0.5f, 0.5f, 0.0f, 1.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 1.0f,
+			-0.5f, -0.5f, 0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f,
+			0.5f, -0.5f, 0.5f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 1.0f,
+
+			//Top face
+			0.5f, 0.5f, -0.5f, 1.0f, 0.0f, 0.0f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f,
+			-0.5f, 0.5f, -0.5f, 0.0f, 1.0f, 0.0f, 0.0f ,1.0f,0.0f, 1.0f, 0.0f,
+			-0.5f, 0.5f, 0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,0.0f, 1.0f, 0.0f,
+			0.5f, 0.5f, 0.5f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f,0.0f, 1.0f, 0.0f,
+
+			//Right face
+			0.5f, 0.5f, -0.5f, 1.0f, 0.0f, 0.0f, 1.0f, 1.0f, 1.0f, 0.0f, 0.0f,
+			0.5f, 0.5f, 0.5f, 0.0f, 1.0f, 0.0f, 0.0f ,1.0f,1.0f, 0.0f, 0.0f,
+			0.5f, -0.5f, 0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,1.0f, 0.0f, 0.0f,
+			0.5f, -0.5f, -0.5f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f,1.0f, 0.0f, 0.0f,
+
+			//left face
+			-0.5f, 0.5f, 0.5f, 1.0f, 0.0f, 0.0f, 1.0f, 1.0f,-1.0f, 0.0f, 0.0f,
+			-0.5f, 0.5f, -0.5f, 0.0f, 1.0f, 0.0f, 0.0f ,1.0f,-1.0f, 0.0f, 0.0f,
+			-0.5f, -0.5f,-0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,-1.0f, 0.0f, 0.0f,
+			-0.5f, -0.5f, 0.5f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f,-1.0f, 0.0f, 0.0f,
+
+			//Bottom face
+			 0.5f, -0.5f, 0.5f, 1.0f, 0.0f, 0.0f, 1.0f, 1.0f,0.0f, -1.0f, 0.0f,
+			-0.5f, -0.5f, 0.5f, 0.0f, 1.0f, 0.0f, 0.0f ,1.0f,0.0f, -1.0f, 0.0f,
+			-0.5f, -0.5f, -0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,0.0f, -1.0f, 0.0f,
+			0.5f, -0.5f, -0.5f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f,0.0f, -1.0f, 0.0f,
+
+			//Back face
+			-0.5f, 0.5f,-0.5f, 1.0f, 0.0f, 0.0f,  1.0f, 1.0f,  0.0f, 0.0f, -1.0f,
+			0.5f, 0.5f, -0.5f, 0.0f, 1.0f, 0.0f, 0.0f, 1.0f,0.0f, 0.0f, -1.0f,
+			0.5f, -0.5f, -0.5f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f,0.0f, 0.0f, -1.0f,
+			-0.5f, -0.5f, -0.5f, 1.0f, 1.0f, 0.0f, 1.0f, 0.0f,0.0f, 0.0f, -1.0f
+		};
+
+
+
+
+		std::vector<unsigned int> indices = {
+			//Front face
+			0,1,2,
+			0,2,3,
+			//Top face
+			 4,5,6,
+			 4,6,7,
+			 //Right face
+			 8,9,10,
+			 8,10,11,
+			 //Left face
+			 12,13,14,
+			 12,14,15,
+			 //botoom face
+			 16,17,18,
+			 16,18,19,
+			 //Back face
+			 20,21,22,
+			 20,22,23
+
+		};
+
+		my_eng::VertexLayout vert_layout;
+		//Positions
+		vert_layout.elements.push_back({ 0,3,GL_FLOAT,0 });
+		//Colors
+		vert_layout.elements.push_back({ 1,3,GL_FLOAT,sizeof(float) * 3 });
+		//UV
+		vert_layout.elements.push_back({ 2,2,GL_FLOAT,sizeof(float) * 6 });
+		//normals
+		vert_layout.elements.push_back({ 3,3,GL_FLOAT,sizeof(float) * 8 });
+		vert_layout.stride = sizeof(float) * 11;
+		auto mesh = std::make_shared<my_eng::Mesh>(vert_layout, vertices, indices);
+
+		return mesh;
+	}
+
 }

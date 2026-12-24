@@ -40,6 +40,15 @@ namespace my_eng {
 		glUniformMatrix4fv(loc, 1, GL_FALSE, glm::value_ptr(mat));
 	}
 
+	// Sets a vec3 uniform in this shader. The shader must be bound first.
+	void ShaderProgram::setUniform(const std::string& name, const glm::vec3& val) {
+		// Find which slot the uniform with this name lives in.
+		auto loc = GetUniformLocation(name);
+
+		// Copy the 3 floats into that slot.
+		glUniform3fv(loc, 1, glm::value_ptr(val));
+	}
+
 	void ShaderProgram::SetTexture(const std::string& name, Texture* texture) {
 		auto loc = GetUniformLocation(name);
 		glActiveTexture(GL_TEXTURE0 + my_curTextureUnit);

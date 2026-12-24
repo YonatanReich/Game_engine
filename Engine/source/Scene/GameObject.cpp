@@ -82,4 +82,16 @@ namespace my_eng{
 				return GetLocalTransform();
 			}
 		}
+
+		// Returns this object's origin in world space, including all parent transforms.
+		glm::vec3 GameObject::GetWorldPosition() const {
+			// The object's own origin is (0, 0, 0) in local space.
+			// w = 1 marks it as a point, so the matrix's translation applies to it.
+			glm::vec4 hom = GetWorldTransform() * glm::vec4(0.0f, 0.0f, 0.0f, 1.0f);
+
+			// Convert from homogeneous (x, y, z, w) back to 3D: drop w, then divide by it.
+			return glm::vec3(hom) / hom.w;
+		}
+
+
 }

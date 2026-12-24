@@ -13,6 +13,8 @@ namespace my_eng {
 		Mesh& operator=(const Mesh&) = delete;
 		Mesh(const VertexLayout& layout, const std::vector<float>& vertices, const std::vector<uint32_t>& indices);
 		Mesh(const VertexLayout& layout, const std::vector<float>& vertices);
+
+		static std::shared_ptr<Mesh> Createcube();
 		static std::shared_ptr<Mesh> Load(const std::string& path);
 
 

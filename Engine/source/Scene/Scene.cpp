@@ -1,5 +1,6 @@
 #include "Scene/Scene.h"
 #include "Scene/GameObject.h"
+#include "Scene/components/LightComponent.h"
 #include<string>
 
 namespace my_eng {
@@ -89,4 +90,27 @@ namespace my_eng {
 	GameObject* Scene::GetMainCamera(){
 		return my_mainCamera;
 	}
+	//Iterate through all objects, recursively check if they have a light component, and if so
+	//grab its color and pos
+	std::vector<LightData> Scene::CollectLights(){
+		std::vector<LightData> lights;
+		for (auto& obj : my_objects) {
+			CollectLightRecurse(obj.get(), lights);
+		}
+		return lights;
+	}
+
+	void Scene::CollectLightRecurse(GameObject* obj, std::vector<LightData>& out) {
+		if (auto light = obj->GetComponent<LightComponent>()) {
+			LightData data;
+			data.color = light->GetColor();
+			data.pos = obj->GetWorldPosition();
+			out.push_back(data);
+			for (auto& child : obj->my_children) {
+				CollectLightRecurse(child.get(), out);
+			}
+		}
+	}
+
+
 }

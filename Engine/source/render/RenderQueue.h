@@ -1,6 +1,7 @@
 #pragma once
 #include<vector>
 #include<glm/mat4x4.hpp>
+#include "Common.h"
 namespace my_eng {
 	class Mesh;
 	class Material;
@@ -12,17 +13,14 @@ namespace my_eng {
 		glm::mat4 modelMatrix;
 	};
 
-	struct CameraData {
-		glm::mat4 viewMatrix;
-		glm::mat4 projMatrix;
-	};
+	
 
 	class RenderQueue {
 	public:
 		//Add a render command
 		void Submit(const RenderCommand& command);
 		//Execute all render commands from the queue
-		void Draw(GraphicsAPI& graphicsAPI, const CameraData& camData);
+		void Draw(GraphicsAPI& graphicsAPI, const CameraData& camData,const std::vector<LightData> lights);
 	private:
 		std::vector<RenderCommand> my_commands;
 
