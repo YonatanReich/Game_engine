@@ -37,7 +37,7 @@ namespace my_eng {
 
 		const glm::vec3& GetPos() const;
 		void SetPos(const glm::vec3& pos);
-
+		glm::vec3 GetWorldPosition() const;
 		const glm::quat& GetRot() const;
 		void SetRot(const glm::quat& rot);
 

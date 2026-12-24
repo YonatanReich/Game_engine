@@ -19,6 +19,7 @@ namespace my_eng {
 		void SetUniform(const std::string&, float val);
 		void SetUniform(const std::string& name, float v0, float v1);
 		void SetUniform(const std::string& name, const glm::mat4& mat);
+		void setUniform(const std::string& name, const glm::vec3& val);
 		void SetTexture(const std::string& name, Texture* texture);
 
 	private:

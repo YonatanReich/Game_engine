@@ -101,6 +101,7 @@ namespace my_eng {
 
 			//Update the Camera
 			CameraData camData;
+			std::vector<LightData> lights;
 			int width;
 			int height;
 			glfwGetWindowSize(my_window, &width, &height);
@@ -114,9 +115,11 @@ namespace my_eng {
 						camData.projMatrix = camComp->GetProjectionMatrix(aspect);
 					}
 				}
+
+				lights = my_curScene->CollectLights();
 			}
 
-			my_renderQueue.Draw(my_graphicsAPI, camData);
+			my_renderQueue.Draw(my_graphicsAPI, camData,lights);
 			glfwSwapBuffers(my_window);
 
 			//Update the poisiton of the cursor
