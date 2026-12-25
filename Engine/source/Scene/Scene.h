@@ -18,6 +18,7 @@ namespace my_eng{
 		T* CreateGameObject(const std::string& name, GameObject* parent = nullptr) {
 			auto obj = new T();
 			obj->SetName(name);
+			obj->my_scene = this;
 			SetParent(obj, parent);
 			return obj;
 		}

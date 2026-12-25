@@ -7,8 +7,10 @@
 #include"Scene/Component.h"
 #include <glm/gtc/quaternion.hpp>
 
+
 namespace my_eng {
 	//A general object class that is in the scene, every object in view will inherit this class
+	class Scene;
 	class GameObject {
 	public:
 		virtual ~GameObject() = default;
@@ -16,6 +18,8 @@ namespace my_eng {
 		const std::string& GetName() const;
 		void SetName(const std::string& name);
 		GameObject* GetParent();
+		bool SetParent(GameObject* parent);
+		Scene* GetScene();
 		void MarkForDestrcution();
 		//Component handling
 		void AddComponent(Component* component);
@@ -46,7 +50,7 @@ namespace my_eng {
 
 		glm::mat4 GetLocalTransform() const;
 		glm::mat4 GetWorldTransform() const;
-
+		static GameObject* LoadGLTF(const std::string& path);
 	protected:
 		GameObject() = default;
 
@@ -59,6 +63,7 @@ namespace my_eng {
 		glm::vec3 my_position = glm::vec3(0.0f);
 		glm::quat my_rotation = glm::vec3(0.0f,0.0f,0.0f);
 		glm::vec3 my_scale = glm::vec3(1.0f);
+		Scene* my_scene = nullptr;
 
 		friend class Scene;
 	};

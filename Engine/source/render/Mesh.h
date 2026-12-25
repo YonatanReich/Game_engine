@@ -15,7 +15,6 @@ namespace my_eng {
 		Mesh(const VertexLayout& layout, const std::vector<float>& vertices);
 
 		static std::shared_ptr<Mesh> Createcube();
-		static std::shared_ptr<Mesh> Load(const std::string& path);
 
 
 		void Bind();

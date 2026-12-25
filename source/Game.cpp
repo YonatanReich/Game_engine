@@ -7,6 +7,8 @@ bool Game::Init(){
     auto& fs = my_eng::Engine::getInstance().GetFileSys();
 
 	my_scene = new my_eng::Scene();
+    my_eng::Engine::getInstance().SetScene(my_scene);
+
 	auto camera = my_scene->CreateGameObject("Camera");
 	camera->AddComponent(new my_eng::CameraComponent());
 	camera->SetPos(glm::vec3(0.0f, 0.0f, 2.0f));
@@ -38,19 +40,15 @@ bool Game::Init(){
     objectC->SetRot(glm::vec3(1.0f, 2.0f, 1.0f));
     objectC->SetScale(glm::vec3(1.5f, 1.5f, 1.5f));
 
-    auto suzanneMesh = my_eng::Mesh::Load("models/suzanne.gltf");
-    auto suzanneMat = my_eng::Material::Load("materials/suzanne.mat");
-    auto suzanneObj = my_scene->CreateGameObject("suzanne");
-    suzanneObj->AddComponent(new my_eng::MeshComponent(suzanneMat,suzanneMesh));
-    suzanneObj->SetPos(glm::vec3(0.0f, 0.0f, -5.0f));
 
+    auto suzanneObj = my_eng::GameObject::LoadGLTF("models/suzanne.gltf");
+    suzanneObj->SetPos(glm::vec3(0.0f, 0.0f, -5.0f));
     auto light = my_scene->CreateGameObject("Light");
     auto lightComp = new my_eng::LightComponent();
     lightComp->SetColor(glm::vec3(1.0f));
     light->AddComponent(lightComp);
     light->SetPos(glm::vec3(0.0f, 5.0f, 0.0f));
 
-	my_eng::Engine::getInstance().SetScene(my_scene);
 	return true;
 }
 
