@@ -113,6 +113,7 @@ namespace my_eng {
 					if (camComp) {
 						camData.viewMatrix = camComp->GetViewMatrix();
 						camData.projMatrix = camComp->GetProjectionMatrix(aspect);
+						camData.pos = camObj->GetWorldPosition();
 					}
 				}
 
@@ -159,6 +160,11 @@ namespace my_eng {
 	FileSystem& Engine::GetFileSys() {
 		return my_fileSys;
 	}
+
+	TextureManager& Engine::GetTextureManager() {
+		return my_textureManager;
+	}
+
 
 
 	void Engine::SetScene(Scene* scene) {

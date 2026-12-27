@@ -36,7 +36,7 @@ namespace my_eng {
 			return nullptr;
 		}
 
-
+		GameObject* FindChildByNAme(const std::string& name);
 		bool IsAlive() const;
 
 		const glm::vec3& GetPos() const;
@@ -51,6 +51,11 @@ namespace my_eng {
 		glm::mat4 GetLocalTransform() const;
 		glm::mat4 GetWorldTransform() const;
 		static GameObject* LoadGLTF(const std::string& path);
+
+		void SetActive(bool active);
+		bool IsActive();
+
+
 	protected:
 		GameObject() = default;
 
@@ -64,6 +69,7 @@ namespace my_eng {
 		glm::quat my_rotation = glm::vec3(0.0f,0.0f,0.0f);
 		glm::vec3 my_scale = glm::vec3(1.0f);
 		Scene* my_scene = nullptr;
+		bool my_isActive = true;
 
 		friend class Scene;
 	};

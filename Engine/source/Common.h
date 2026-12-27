@@ -7,6 +7,7 @@ namespace my_eng {
 	struct CameraData {
 		glm::mat4 viewMatrix;
 		glm::mat4 projMatrix;
+		glm::vec3 pos;
 	};
 
 	struct LightData {

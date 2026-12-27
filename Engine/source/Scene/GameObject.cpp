@@ -5,7 +5,7 @@
 #include "render/Material.h"
 #include "render/Mesh.h"
 #include "scene/components/MeshComponent.h"
-
+#include "scene/components/AnimationComponent.h"
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/glm.hpp>
 #include <glm/gtc/type_ptr.hpp>
@@ -18,6 +18,10 @@
 
 namespace my_eng{
 		void GameObject::Update(float deltaTime) {
+
+            if (!my_isActive) {
+                return;
+            }
 
 			for(auto& component : my_components) {
 				component->Update(deltaTime);
@@ -353,7 +357,7 @@ namespace my_eng{
                                 {
                                     // For filesystem::path, "/" means "join": folder/file.png
                                     auto path = folder / std::string(texture->image->uri);
-                                    auto tex = Texture::Load(path.string());
+                                    auto tex = Engine::getInstance().GetTextureManager().GetOrLoadTexture(path.string());
                                     // Give the texture to the shader under this name
                                     mat->setParam("baseColorTexture", tex);
                                 }
@@ -369,7 +373,7 @@ namespace my_eng{
                                 if (texture->image->uri)
                                 {
                                     auto path = folder / std::string(texture->image->uri);
-                                    auto tex = Texture::Load(path.string());
+                                    auto tex = Engine::getInstance().GetTextureManager().GetOrLoadTexture(path.string());
                                     mat->setParam("baseColorTexture", tex);
                                 }
                             }
@@ -389,44 +393,248 @@ namespace my_eng{
             }
         }
 
-		GameObject* GameObject::LoadGLTF(const std::string& path) {
-			auto contents = Engine::getInstance().GetFileSys().LoadAssetFileText(path);
-			if (path.empty()) {
-				return nullptr;
-			}
-		// Parse the file contents into a cgltf_data structure (the node/mesh/accessor description).
-		// Default options let cgltf auto-detect glTF (json) vs GLB (binary).
-			cgltf_options options = {};
-			cgltf_data* data = nullptr;
-			cgltf_result res = cgltf_parse(&options, contents.data(), contents.size(), &data);
-			if (res != cgltf_result_success) {
-				return nullptr;
-			}
+        auto ReadScalar = [](cgltf_accessor* acc, cgltf_size index)
+            {
+                float res = 0.0f;
+                cgltf_accessor_read_float(acc, index, &res, 1);
+                return res;
+            };
 
-			auto fullPath = Engine::getInstance().GetFileSys().GetAssetsFolder() / path;
-			auto fullFolderPath = fullPath.remove_filename();
-			auto relFolderPath = std::filesystem::path(path).remove_filename(); 
-			res = cgltf_load_buffers(&options, data, fullPath.remove_filename().string().c_str());
-			if (res != cgltf_result_success) {
-				// Parsing allocated data, so free it before bailing out
-				cgltf_free(data);
-				return nullptr;
-			}
+        auto ReadVec3 = [](cgltf_accessor* acc, cgltf_size index)
+            {
+                glm::vec3 res;
+                cgltf_accessor_read_float(acc, index, glm::value_ptr(res), 3);
+                return res;
+            };
 
-			//GLTF stores data in nodes. each node may contain 0 or 1 meshes, and children of said nodes.
-			//each node is mapped to 1 game object
-			//Each GLTF mesh can have multiple primitives, and each primitive has Geometry and Material properties
+        auto ReadQuat = [](cgltf_accessor* acc, cgltf_size index)
+            {
+                float res[4] = { 0.0f, 0.0f, 0.0f, 1.0f };
+                cgltf_accessor_read_float(acc, index, res, 4);
+                return glm::quat(res[3], res[0], res[1], res[2]);
+            };
 
-			auto resObj = Engine::getInstance().GetScene()->CreateGameObject("Result");
-			auto& scene = data->scenes[0];
+        auto ReadTimes = [](cgltf_accessor* acc, std::vector<float>& outTimes)
+            {
+                outTimes.resize(acc->count);
+                for (cgltf_size i = 0; i < acc->count; ++i)
+                {
+                    outTimes[i] = ReadScalar(acc, i);
+                }
+            };
 
-			for (cgltf_size i = 0; i < scene.nodes_count; ++i) {
-				auto node = scene.nodes[i];
-				ParseGLTFNode(node, resObj, relFolderPath);
-			}
+        auto ReadOutputVec3 = [](cgltf_accessor* acc, std::vector<glm::vec3>& outValues)
+            {
+                outValues.resize(acc->count);
+                for (cgltf_size i = 0; i < acc->count; ++i)
+                {
+                    outValues[i] = ReadVec3(acc, i);
+                }
+            };
 
+        auto ReadOutputQuat = [](cgltf_accessor* acc, std::vector<glm::quat>& outValues)
+            {
+                outValues.resize(acc->count);
+                for (cgltf_size i = 0; i < acc->count; ++i)
+                {
+                    outValues[i] = ReadQuat(acc, i);
+                }
+            };
+
+        // Loads a glTF model file and turns it into GameObjects in the current scene.
+ //
+ // Responsible for:
+ //   1. Reading and parsing the file (using the cgltf library)
+ //   2. Creating a root object, with the model's parts as its children
+ //   3. Converting each glTF animation into an AnimationClip
+ //   4. Adding an AnimationComponent to the root, if there are any clips
+ //
+ // path:    file path, relative to the assets folder
+ // returns: the root object, or nullptr if loading failed
+ // Note:    this does not start an animation. Call Play() for that.
+        GameObject* GameObject::LoadGLTF(const std::string& path)
+        {
+            // ---------- 1. Read and parse the file ----------
+            auto contents = Engine::getInstance().GetFileSys().LoadAssetFileText(path);
+            if (contents.empty())
+            {
+                return nullptr; // file is missing or empty
+            }
+
+            cgltf_options options = {};  // all defaults
+            cgltf_data* data = nullptr;  // cgltf puts the parsed file here
+
+            // Read the file's structure: nodes, meshes, animations...
+            cgltf_result res = cgltf_parse(&options, contents.data(), contents.size(), &data);
+            if (res != cgltf_result_success)
+            {
+                return nullptr;
+            }
+
+            // Folder of the file: full path for cgltf, relative path for our own loaders
+            auto fullPath = Engine::getInstance().GetFileSys().GetAssetsFolder() / path;
+            auto fullFolderPath = fullPath.remove_filename();
+            auto relativeFolderPath = std::filesystem::path(path).remove_filename();
+
+            // Load the raw numbers (vertices, keyframes), often kept in a separate .bin file
+            res = cgltf_load_buffers(&options, data, fullFolderPath.string().c_str());
+            if (res != cgltf_result_success)
+            {
+                cgltf_free(data); // parsing succeeded, so we must free it
+                return nullptr;
+            }
+
+            // ---------- 2. Build the objects ----------
+            // The root object that holds the whole model
+            auto resultObject = Engine::getInstance().GetScene()->CreateGameObject("Result");
+            auto scene = &data->scenes[0]; // use the file's first scene
+
+            // Convert each top-level node into an object under the root
+            for (cgltf_size i = 0; i < scene->nodes_count; ++i)
+            {
+                auto node = scene->nodes[i];
+                ParseGLTFNode(node, resultObject, relativeFolderPath);
+            }
+
+            // ---------- 3. Convert the animations ----------
+            std::vector<std::shared_ptr<AnimationClip>> clips;
+            for (cgltf_size ai = 0; ai < data->animations_count; ++ai)
+            {
+                auto& anim = data->animations[ai];
+
+                // One glTF animation becomes one AnimationClip
+                auto clip = std::make_shared<AnimationClip>();
+                clip->name = anim.name ? anim.name : "noname";
+                clip->duration = 0.0f; // grows below as we read keyframes
+
+                // Remembers which track belongs to which node
+                std::unordered_map<cgltf_node*, size_t> trackIndexOf;
+
+                // Returns the node's track, creating it the first time.
+                // Needed because glTF stores position, rotation and scale as separate
+                // channels, but we want all three in ONE track per object.
+                auto GetOrCreateTrack = [&](cgltf_node* node) -> TransformTrack&
+                    {
+                        auto it = trackIndexOf.find(node);
+                        if (it != trackIndexOf.end())
+                        {
+                            return clip->tracks[it->second]; // already exists
+                        }
+
+                        TransformTrack track;
+                        track.targetName = node->name; // used later to find the object
+                        clip->tracks.push_back(track);
+                        size_t idx = clip->tracks.size() - 1;
+                        trackIndexOf[node] = idx;
+                        return clip->tracks[idx];
+                    };
+
+                // A channel = one property (position, rotation or scale) of one node
+                for (cgltf_size ci = 0; ci < anim.channels_count; ++ci)
+                {
+                    auto& channel = anim.channels[ci];
+                    auto sampler = channel.sampler; // holds the keyframes: input = times, output = values
+
+                    // Skip channels with missing data
+                    if (!channel.target_node || !sampler || !sampler->input || !sampler->output)
+                    {
+                        continue;
+                    }
+
+                    // When each keyframe happens, in seconds
+                    std::vector<float> times;
+                    ReadTimes(sampler->input, times);
+
+                    auto& track = GetOrCreateTrack(channel.target_node);
+
+                    // Which property does this channel animate?
+                    // Each case pairs times[i] with values[i] to make keyframe i.
+                    switch (channel.target_path)
+                    {
+                    case cgltf_animation_path_type_translation: // position
+                    {
+                        std::vector<glm::vec3> values;
+                        ReadOutputVec3(sampler->output, values);
+                        track.pos.resize(times.size());
+                        for (size_t i = 0; i < times.size(); ++i)
+                        {
+                            track.pos[i].time = times[i];
+                            track.pos[i].val = values[i];
+                        }
+                    }
+                    break;
+                    case cgltf_animation_path_type_rotation: // rotation (quaternion)
+                    {
+                        std::vector<glm::quat> values;
+                        ReadOutputQuat(sampler->output, values);
+                        track.rot.resize(times.size());
+                        for (size_t i = 0; i < times.size(); ++i)
+                        {
+                            track.rot[i].time = times[i];
+                            track.rot[i].val = values[i];
+                        }
+                    }
+                    break;
+                    case cgltf_animation_path_type_scale: // scale
+                    {
+                        std::vector<glm::vec3> values;
+                        ReadOutputVec3(sampler->output, values);
+                        track.scales.resize(times.size());
+                        for (size_t i = 0; i < times.size(); ++i)
+                        {
+                            track.scales[i].time = times[i];
+                            track.scales[i].val = values[i];
+                        }
+                    }
+                    break;
+                    default: // anything else (such as morph weights) is ignored
+                        break;
+                    }
+
+                    // The clip lasts until its latest keyframe
+                    clip->duration = std::max(clip->duration, times.back());
+                }
+
+                clips.push_back(std::move(clip));
+            }
+
+            // ---------- 4. Attach the animations to the root ----------
+            if (!clips.empty())
+            {
+                auto animComp = new AnimationComponent();
+                resultObject->AddComponent(animComp);
+                for (auto& clip : clips)
+                {
+                    animComp->RegisterClip(clip->name, clip); // play later by name
+                }
+            }
+
+            // Everything was copied into our own objects, so free cgltf's data
             cgltf_free(data);
 
-            return resObj;
-		}
+            return resultObject;
+        }
+
+
+
+        GameObject* GameObject::FindChildByNAme(const std::string& name) {
+            if (my_name == name) {
+                return this;
+            }
+
+            for (auto& child : my_children) {
+                if (auto res = child->FindChildByNAme(name)) {
+                    return res;
+                }
+            }
+            return nullptr;
+        }
+
+        void GameObject::SetActive(bool active) {
+            my_isActive = active;
+        }
+        bool GameObject::IsActive() {
+            return my_isActive;
+        }
+
 }

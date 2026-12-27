@@ -16,5 +16,7 @@
 #include "Scene/components/MeshComponent.h"
 #include "Scene/components/CameraComponent.h"
 #include "Scene/components/PlayerControllerComponent.h"
+#include "Scene/components/AnimationComponent.h"
 #include "Scene/components/LightComponent.h"
 #include "io/FileSystem.h"
+

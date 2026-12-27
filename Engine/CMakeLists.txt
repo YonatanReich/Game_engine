@@ -43,6 +43,8 @@ set(PROJECT_SOURCE_FILES
 	source/Scene/components/PlayerControllerComponent.h
 	source/Scene/components/PlayerControllerComponent.cpp
 	source/Scene/components/LightComponent.cpp
+	source/Scene/components/AnimationComponent.h
+	source/Scene/components/AnimationComponent.cpp
 	source/io/FileSystem.h
 	source/io/FileSystem.cpp
 	

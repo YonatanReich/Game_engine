@@ -16,6 +16,8 @@ namespace my_eng {
 			shaderProg->SetUniform("uModel", command.modelMatrix);
 			shaderProg->SetUniform("uView", camData.viewMatrix);
 			shaderProg->SetUniform("uProj", camData.projMatrix);
+			shaderProg->setUniform("uCameraPos", camData.pos);
+
 			if (!lights.empty()) {
 				auto& light = lights[0];
 				shaderProg->setUniform("uLight.color", light.color);

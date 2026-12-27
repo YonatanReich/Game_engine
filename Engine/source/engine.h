@@ -1,6 +1,7 @@
 #pragma once
 #include "input/InputManager.h"
 #include "graphics/GraphicsAPI.h"
+#include "graphics/Texture.h"
 #include"render/RenderQueue.h"
 #include"Scene/Scene.h"
 #include <memory>
@@ -50,6 +51,7 @@ namespace my_eng
 		GraphicsAPI& GetGraphicsAPI();
 		RenderQueue& GetRenderQueue();
 		FileSystem& GetFileSys();
+		TextureManager& GetTextureManager();
 
 
 		//Scene functions
@@ -63,6 +65,7 @@ namespace my_eng
 		InputManager my_inputManager;
 		GraphicsAPI my_graphicsAPI;
 		RenderQueue my_renderQueue;
+		TextureManager my_textureManager;
 		std::unique_ptr<Scene> my_curScene;
 		FileSystem my_fileSys;
 	};

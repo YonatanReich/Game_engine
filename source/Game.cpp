@@ -41,8 +41,23 @@ bool Game::Init(){
     objectC->SetScale(glm::vec3(1.5f, 1.5f, 1.5f));
 
 
-    auto suzanneObj = my_eng::GameObject::LoadGLTF("models/suzanne.gltf");
+    auto suzanneObj = my_eng::GameObject::LoadGLTF("models/suzanne/suzanne.gltf");
     suzanneObj->SetPos(glm::vec3(0.0f, 0.0f, -5.0f));
+    auto gun = my_eng::GameObject::LoadGLTF("models/sten_gunmachine_carbine/scene.gltf");
+    gun->SetParent(camera);
+    gun->SetPos(glm::vec3(0.75f, -0.5f, -0.75f));
+    gun->SetScale(glm::vec3(-1.0f, 1.0f, 1.0f));
+
+    if (auto anim = gun->GetComponent<my_eng::AnimationComponent>()) {
+        if (auto bullet = gun->FindChildByNAme("bullet_33")) {
+            bullet->SetActive(false);
+        }
+        if (auto fire = gun->FindChildByNAme("BOOM_35")) {
+            fire->SetActive(false);
+        }
+        anim->Play("shoot",false);
+    }
+
     auto light = my_scene->CreateGameObject("Light");
     auto lightComp = new my_eng::LightComponent();
     lightComp->SetColor(glm::vec3(1.0f));
