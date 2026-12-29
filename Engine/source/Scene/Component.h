@@ -6,6 +6,7 @@ namespace my_eng {
 	public:
 		virtual ~Component() = default;
 		virtual void Update(float deltaTime) = 0;
+		virtual void Init() {} // called by GameObject::AddComponent once the owner is set
 		virtual size_t GetTypeId() const = 0;
 		GameObject* GetOwner();
 

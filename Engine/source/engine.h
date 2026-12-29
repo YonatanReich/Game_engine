@@ -1,11 +1,15 @@
 #pragma once
 #include "input/InputManager.h"
 #include "graphics/GraphicsAPI.h"
+#include "graphics/Texture.h"
 #include"render/RenderQueue.h"
 #include"Scene/Scene.h"
 #include <memory>
 #include <chrono>
 #include "io/FileSystem.h"
+#include "physics/PhysicsManager.h"
+
+
 
 struct GLFWwindow;
 
@@ -50,6 +54,8 @@ namespace my_eng
 		GraphicsAPI& GetGraphicsAPI();
 		RenderQueue& GetRenderQueue();
 		FileSystem& GetFileSys();
+		TextureManager& GetTextureManager();
+		PhysicsManager& GetPhysicsManager();
 
 
 		//Scene functions
@@ -63,7 +69,9 @@ namespace my_eng
 		InputManager my_inputManager;
 		GraphicsAPI my_graphicsAPI;
 		RenderQueue my_renderQueue;
+		TextureManager my_textureManager;
 		std::unique_ptr<Scene> my_curScene;
 		FileSystem my_fileSys;
+		PhysicsManager my_physicsManager;
 	};
 }

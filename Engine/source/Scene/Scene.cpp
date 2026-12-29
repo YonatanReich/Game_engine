@@ -80,6 +80,7 @@ namespace my_eng {
 	GameObject* Scene::CreateGameObject(const std::string& name, GameObject* parent) {
 		auto obj = new GameObject();
 		obj->SetName(name);
+		obj->my_scene = this;
 		SetParent(obj, parent);
 		return obj;
 	}

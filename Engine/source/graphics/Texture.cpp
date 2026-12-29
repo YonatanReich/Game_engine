@@ -23,7 +23,16 @@ namespace my_eng {
 		glBindTexture(GL_TEXTURE_2D, my_textureID);
 		GLenum fmt = numChannels == 4 ? GL_RGBA : numChannels == 3 ? GL_RGB : GL_RED;
 		glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
-		glTexImage2D(GL_TEXTURE_2D, 0, fmt, width, height, 0, fmt, GL_UNSIGNED_BYTE, data);
+
+		GLint internalFormat = GL_RGB;
+		GLenum format = GL_RGB;
+
+		if (numChannels == 4) {
+			internalFormat = GL_RGBA;
+			format = GL_RGBA;
+		}
+
+		glTexImage2D(GL_TEXTURE_2D, 0, internalFormat, width, height, 0, format, GL_UNSIGNED_BYTE, data);
 		glGenerateMipmap(GL_TEXTURE_2D);
 
 		glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT);
@@ -48,5 +57,14 @@ namespace my_eng {
 		return result;
 	}
 
+	std::shared_ptr<Texture> TextureManager::GetOrLoadTexture(const std::string& path) {
+		auto it = my_textures.find(path);
+		if (it != my_textures.end()) {
+			return it->second;
+		}
+		auto texture = Texture::Load(path);
+		my_textures[path] = texture;
+		return texture;
+	}
 
 }

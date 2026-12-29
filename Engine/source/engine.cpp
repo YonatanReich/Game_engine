@@ -77,6 +77,7 @@ namespace my_eng {
 			return false;
 		}
 		my_graphicsAPI.Init();
+		my_physicsManager.Init();
 		return my_application->Init();
 	}
 
@@ -94,6 +95,8 @@ namespace my_eng {
 			auto now = std::chrono::high_resolution_clock::now();
 			float deltaTime = std::chrono::duration<float>(now - my_lastTimePoint).count();
 			my_lastTimePoint = std::chrono::high_resolution_clock::now();
+
+			my_physicsManager.Update(deltaTime);
 			my_application->update(deltaTime);
 			//Render
 			my_graphicsAPI.SetClearColor(1.0f, 1.0f, 1.0f, 1.0f);
@@ -113,6 +116,7 @@ namespace my_eng {
 					if (camComp) {
 						camData.viewMatrix = camComp->GetViewMatrix();
 						camData.projMatrix = camComp->GetProjectionMatrix(aspect);
+						camData.pos = camObj->GetWorldPosition();
 					}
 				}
 
@@ -159,6 +163,15 @@ namespace my_eng {
 	FileSystem& Engine::GetFileSys() {
 		return my_fileSys;
 	}
+
+	TextureManager& Engine::GetTextureManager() {
+		return my_textureManager;
+	}
+
+	PhysicsManager& Engine::GetPhysicsManager() {
+		return my_physicsManager;
+	}
+
 
 
 	void Engine::SetScene(Scene* scene) {
