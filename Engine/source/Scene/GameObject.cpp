@@ -55,8 +55,12 @@ namespace my_eng{
 		}
 		//Add a component to the game object, and make the game object its owner
 		void GameObject::AddComponent(Component* component){
+            if (!component) {
+                return;
+            }
 			my_components.emplace_back(component);
 			component->my_owner = this;
+			component->Init();
 		}
 
 		void GameObject::SetName(const std::string& name) {

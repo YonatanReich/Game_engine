@@ -18,5 +18,12 @@
 #include "Scene/components/PlayerControllerComponent.h"
 #include "Scene/components/AnimationComponent.h"
 #include "Scene/components/LightComponent.h"
+#include "Scene/components/PhysicsComponent.h"
 #include "io/FileSystem.h"
+#include "physics/PhysicsManager.h"
+#include "physics/Collider.h"
+#include "physics/RigidBody.h"
+
+
+
 

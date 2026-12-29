@@ -4,6 +4,8 @@
 #include <memory>
 #include <string>
 #include <vector>
+#include <glm/glm.hpp>
+#include <glm/vec3.hpp>
 namespace my_eng {
 	//A container for 3D geometry data
 	class Mesh {
@@ -15,6 +17,7 @@ namespace my_eng {
 		Mesh(const VertexLayout& layout, const std::vector<float>& vertices);
 
 		static std::shared_ptr<Mesh> Createcube();
+		static std::shared_ptr<Mesh> CreateBox(const glm::vec3& extents = glm::vec3(1.0f));
 
 
 		void Bind();

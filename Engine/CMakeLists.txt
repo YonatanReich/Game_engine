@@ -45,9 +45,19 @@ set(PROJECT_SOURCE_FILES
 	source/Scene/components/LightComponent.cpp
 	source/Scene/components/AnimationComponent.h
 	source/Scene/components/AnimationComponent.cpp
+	source/Scene/components/PhysicsComponent.h
+	source/Scene/components/PhysicsComponent.cpp
 	source/io/FileSystem.h
 	source/io/FileSystem.cpp
-	
+	source/physics/PhysicsManager.h
+	source/physics/PhysicsManager.cpp
+	source/physics/Collider.h
+	source/physics/Collider.cpp
+	source/physics/RigidBody.h
+	source/physics/RigidBody.cpp
+
+
+
 )
 
 include_directories(source)
@@ -84,10 +94,23 @@ target_include_directories(${PROJECT_NAME} PUBLIC
 
 target_include_directories(${PROJECT_NAME} PRIVATE ${PROJECT_BINARY_DIR})
 
+
+option(BUILD_UNIT_TESTS OFF)
+option(BUILD_BULLET2_DEMOS OFF)
+option(BUILD_EXTRAS OFF)
+option(BUILD_SHARED_LIBS OFF)
+# Bullet 3.25 declares cmake_minimum_required(2.4.3); CMake 4+ rejects anything < 3.5
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
+add_subdirectory(thirdparty/bullet3-3.25)
+target_include_directories(${PROJECT_NAME} PRIVATE thirdparty/bullet3-3.25/src)
+
 # Link all thirdparty libraries
 target_link_libraries(${PROJECT_NAME} 
     glfw 
     glew_s
+	LinearMath
+	BulletCollision
+	BulletDynamics
 )
 # glew_s is the static build; without this, linker looks for __imp_ DLL symbols
 target_compile_definitions(${PROJECT_NAME} PUBLIC GLEW_STATIC)

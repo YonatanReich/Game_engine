@@ -11,7 +11,6 @@ bool Game::Init(){
 
 	auto camera = my_scene->CreateGameObject("Camera");
 	camera->AddComponent(new my_eng::CameraComponent());
-	camera->SetPos(glm::vec3(0.0f, 0.0f, 2.0f));
 	camera->AddComponent(new::my_eng::playerControllerComponent());
 	my_scene->SetMainCamera(camera);
 
@@ -21,7 +20,7 @@ bool Game::Init(){
     
 
 
-    auto mesh = my_eng::Mesh::Createcube();
+    auto mesh = my_eng::Mesh::CreateBox();
 
 
     auto material = my_eng::Material::Load("materials/brick.mat");
@@ -63,6 +62,27 @@ bool Game::Init(){
     lightComp->SetColor(glm::vec3(1.0f));
     light->AddComponent(lightComp);
     light->SetPos(glm::vec3(0.0f, 5.0f, 0.0f));
+
+    auto ground = my_scene->CreateGameObject("Ground");
+    ground->SetPos(glm::vec3(0.0f, -5.0f, 0.0f));
+    glm::vec3 grounExtents(20.0f, 2.0f, 20.f);
+    auto groundMesh = my_eng::Mesh::CreateBox(grounExtents);
+    ground->AddComponent(new my_eng::MeshComponent(material, groundMesh));
+
+    auto groundCollider = std::make_shared<my_eng::BoxCollider>(grounExtents);
+    auto groundBody = std::make_shared<my_eng::RigidBody>(my_eng::BodyType::Static, groundCollider, 0.0f, 0.5f);
+    ground->AddComponent(new my_eng::PhysicsComponent(groundBody));
+
+    auto boxObj = my_scene->CreateGameObject("FallingBox");
+    boxObj->AddComponent(new my_eng::MeshComponent(material, mesh));
+    boxObj->SetPos(glm::vec3(0.0f, 2.0f, 2.0f));
+    boxObj->SetRot(glm::vec3(1.0f, 2.0f, 0.0f));
+    auto boxCollider = std::make_shared<my_eng::BoxCollider>(glm::vec3(1.0f));
+    auto boxBody = std::make_shared<my_eng::RigidBody>(
+        my_eng::BodyType::Dynamic, boxCollider, 5.0f, 0.5f);
+    boxObj->AddComponent(new my_eng::PhysicsComponent(boxBody));
+
+    camera->SetPos(glm::vec3(0.0f, 1.0f, 7.0f));
 
 	return true;
 }
