@@ -1,6 +1,7 @@
 #include "Game.h"
 #include<vector>
 #include"TestObject.h"
+#include "Player.h"
 
 bool Game::Init(){
 
@@ -9,10 +10,10 @@ bool Game::Init(){
 	my_scene = new my_eng::Scene();
     my_eng::Engine::getInstance().SetScene(my_scene);
 
-	auto camera = my_scene->CreateGameObject("Camera");
-	camera->AddComponent(new my_eng::CameraComponent());
-	camera->AddComponent(new::my_eng::playerControllerComponent());
-	my_scene->SetMainCamera(camera);
+    auto player = my_scene->CreateGameObject<Player>("Player");
+    player->Init();
+
+	my_scene->SetMainCamera(player);
 
     my_scene->CreateGameObject<TestObject>("TestObject");
 
@@ -42,20 +43,6 @@ bool Game::Init(){
 
     auto suzanneObj = my_eng::GameObject::LoadGLTF("models/suzanne/suzanne.gltf");
     suzanneObj->SetPos(glm::vec3(0.0f, 0.0f, -5.0f));
-    auto gun = my_eng::GameObject::LoadGLTF("models/sten_gunmachine_carbine/scene.gltf");
-    gun->SetParent(camera);
-    gun->SetPos(glm::vec3(0.75f, -0.5f, -0.75f));
-    gun->SetScale(glm::vec3(-1.0f, 1.0f, 1.0f));
-
-    if (auto anim = gun->GetComponent<my_eng::AnimationComponent>()) {
-        if (auto bullet = gun->FindChildByNAme("bullet_33")) {
-            bullet->SetActive(false);
-        }
-        if (auto fire = gun->FindChildByNAme("BOOM_35")) {
-            fire->SetActive(false);
-        }
-        anim->Play("shoot",false);
-    }
 
     auto light = my_scene->CreateGameObject("Light");
     auto lightComp = new my_eng::LightComponent();
@@ -82,7 +69,6 @@ bool Game::Init(){
         my_eng::BodyType::Dynamic, boxCollider, 5.0f, 0.5f);
     boxObj->AddComponent(new my_eng::PhysicsComponent(boxBody));
 
-    camera->SetPos(glm::vec3(0.0f, 1.0f, 7.0f));
 
 	return true;
 }

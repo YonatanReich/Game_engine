@@ -52,7 +52,7 @@ namespace my_eng {
 		void SetClip(AnimationClip* clip);
 		void RegisterClip(const std::string& nmae, const std::shared_ptr<AnimationClip>& clip);
 		void Play(const std::string& name, bool loop = true);
-
+		bool IsPlaying() const;
 	private:
 		void BuildBindings();
 		glm::vec3 Interpolate(const std::vector<KeyFrameVec3>& keys, float time);
@@ -62,7 +62,7 @@ namespace my_eng {
 		AnimationClip* my_clip = nullptr;
 		float my_time = 0.0f;
 		bool my_loop = true;
-		bool my_isPlaiyng = false;
+		bool my_isPlaying = false;
 
 		std::unordered_map<std::string, std::shared_ptr<AnimationClip>> my_clips;
 		std::unordered_map<GameObject*, std::unique_ptr<ObjBinding>> my_bindings;

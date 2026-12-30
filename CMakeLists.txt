@@ -10,6 +10,8 @@ source/Game.h
 source/Game.cpp
 source/TestObject.h
 source/TestObject.cpp
+source/Player.h
+source/Player.cpp
 )
 
 # Add the application

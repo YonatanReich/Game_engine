@@ -6,7 +6,7 @@ namespace my_eng {
 	// poses every animated object to match the new time.
 	void AnimationComponent::Update(float deltaTime) {
 		// Nothing to do if there is no clip, or it isn't playing
-		if (!my_clip || !my_isPlaiyng) {
+		if (!my_clip || !my_isPlaying) {
 			return;
 		}
 
@@ -23,7 +23,7 @@ namespace my_eng {
 			else {
 				// Not looping: rewind the clock and stop
 				my_time = 0.0f;
-				my_isPlaiyng = false;
+				my_isPlaying = false;
 				return;
 			}
 		}
@@ -53,6 +53,11 @@ namespace my_eng {
 			}
 		}
 	}
+
+	bool AnimationComponent::IsPlaying() const{
+		return my_isPlaying;
+	}
+
 
 
 	void AnimationComponent::BuildBindings() {
@@ -92,7 +97,7 @@ namespace my_eng {
 		//Given clip was already playing
 		if (my_clip && my_clip->name == name) {
 			my_time = 0.0f;
-			my_isPlaiyng = true;
+			my_isPlaying = true;
 			my_loop = loop;
 		}
 		else {
@@ -100,7 +105,7 @@ namespace my_eng {
 			if (it != my_clips.end()) {
 				SetClip(it->second.get());
 				my_time = 0.0f;
-				my_isPlaiyng = true;
+				my_isPlaying = true;
 				my_loop = loop;
 			}
 		}
