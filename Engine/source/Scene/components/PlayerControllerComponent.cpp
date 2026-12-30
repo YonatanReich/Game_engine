@@ -5,27 +5,35 @@
 #include <glm/gtc/matrix_transform.hpp>
 #include <glm/vec4.hpp>
 namespace my_eng {
+
+	void playerControllerComponent::Init() {
+		my_kinematicController = std::make_unique<KinematicCharacterController>(0.4f,10.2f);
+	}
+
 	//Update the player character movement and rotation
 	void playerControllerComponent::Update(float deltaTime){
 		auto& inputManager = Engine::getInstance().GetInputManager();
 		auto rot = my_owner->GetRot();
-		if (inputManager.IsMouseButtonPressed(GLFW_MOUSE_BUTTON_LEFT)) {
+		if (inputManager.IsMousePosChanged()) {
+
 			const auto& oldPos = inputManager.GetMousePosOld();
 			const auto& newPos = inputManager.GetMousePosNew();
+
 			float deltaX = newPos.x - oldPos.x;
 			float deltaY = newPos.y - oldPos.y;
 
 			// rotation around Y axis
-			float yAngle = -deltaX * my_sensitivity * deltaTime;
-			glm::quat yRot = glm::angleAxis(yAngle, glm::vec3(0.0f, 1.0f, 0.0f));
+			float yAngle = -deltaX * my_sensitivity;
+			my_yRot += yAngle;
+			glm::quat yRot = glm::angleAxis(glm::radians(my_yRot), glm::vec3(0.0f, 1.0f, 0.0f));
 			
 			// Rotation around X axis
-			float XAngle = -deltaY * my_sensitivity * deltaTime;
-			glm::vec3 right = rot * glm::vec3(1.0f, 0.0f, 0.0f);
-			glm::quat xRot = glm::angleAxis(XAngle, right);
+			float XAngle = -deltaY * my_sensitivity;
+			my_xRot += XAngle;
+			my_xRot = std::clamp(my_xRot, -89.0f, 89.0f);
+			glm::quat xRot = glm::angleAxis(glm::radians(my_xRot), glm::vec3(1.0f, 0.0f, 0.0f));
 			
-			glm::quat deltaRot = yRot * xRot;
-			rot = glm::normalize(deltaRot * rot);
+			rot = glm::normalize(yRot * xRot);
 	
 			my_owner->SetRot(rot);
 		}
@@ -37,23 +45,32 @@ namespace my_eng {
 
 		glm::vec3 right = rot * glm::vec3(1.0f, 0.0f, 0.0f);
 
-		auto pos = my_owner->GetPos();
+		glm::vec3 move(0.0f);
         //Left/ right Movement
 		if (inputManager.IsKeyPressed(GLFW_KEY_A)) {
-			pos -= right * my_moveSpeed * deltaTime;
+			move -= right;
 		}
 		else if (inputManager.IsKeyPressed(GLFW_KEY_D)) {
-			pos += right * my_moveSpeed * deltaTime;
+			move += right;
 		}
 
 		if (inputManager.IsKeyPressed(GLFW_KEY_S)) {
-			pos -= front * my_moveSpeed * deltaTime;
+			move -= front;
 		}
 		else if (inputManager.IsKeyPressed(GLFW_KEY_W)) {
-			pos += front * my_moveSpeed * deltaTime;
+			move += front;
 		}
-		my_owner->SetPos(pos);
 
+		if (inputManager.IsKeyPressed(GLFW_KEY_SPACE)) {
+			my_kinematicController->jump(glm::vec3(0.0f, 5.0f, 0.0f));
+		}
+
+		//So walking diagonally isnt faster than walking straight
+		if (glm::dot(move, move) > 0) {
+			move = glm::normalize(move);
+		}
+		my_kinematicController->walk(move * my_moveSpeed);
+		my_owner->SetPos(my_kinematicController->GetPos());
 	}
 
 }

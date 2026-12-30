@@ -59,7 +59,7 @@ namespace my_eng {
 	protected:
 		GameObject() = default;
 
-	private:
+	protected:
 		std::string my_name;
 		GameObject* my_parent = nullptr;
 		std::vector<std::unique_ptr<GameObject>> my_children;

@@ -39,12 +39,16 @@ namespace my_eng {
 		void setMousePosNew(const glm::vec2& oldPos);
 		const glm::vec2& GetMousePosNew() const;
 
+		void SetMousePosChanged(bool changed);
+		bool IsMousePosChanged() const;
+
 	private:
 		std::array<bool, 256> my_keys = { false };
 		//Mouse controls fields
 		std::array<bool, 16> my_mouseKeys = { false };
 		glm::vec2 my_mousePosOld = glm::vec2(0.0f);
 		glm::vec2 my_mousePosNew = glm::vec2(0.0f);
+		bool my_mousePosChanged = false;
 
 		//Define the engine class as a friend class so it has access to our construcor
 		friend class Engine;

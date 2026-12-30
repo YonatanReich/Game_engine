@@ -42,4 +42,11 @@ namespace my_eng {
 		return my_mousePosNew;
 	}
 
+	void InputManager::SetMousePosChanged(bool changed) {
+		my_mousePosChanged = changed;
+	}
+	bool InputManager::IsMousePosChanged() const  {
+		return my_mousePosChanged;
+	}
+
 }

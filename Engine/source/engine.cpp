@@ -34,6 +34,7 @@ namespace my_eng {
 		// Old pos is advanced once per frame in Run(), so several events per frame accumulate
 		glm::vec2 curPos(static_cast<float>(xPos), static_cast<float>(yPos));
 		InputManager.setMousePosNew(curPos);
+		InputManager.SetMousePosChanged(true);
 	}
 
 	Engine& Engine::getInstance() {
@@ -65,6 +66,7 @@ namespace my_eng {
 			return false;
 		}
 		//register Keyboard, cursor and curser pos functions
+		glfwSetInputMode(my_window, GLFW_CURSOR, GLFW_CURSOR_DISABLED);
 		glfwSetKeyCallback(my_window, keyCallBack);
 		glfwSetMouseButtonCallback(my_window, mouseButtonCalback);
 		glfwSetCursorPosCallback(my_window, cursorPosCallback);
@@ -128,6 +130,7 @@ namespace my_eng {
 
 			//Update the poisiton of the cursor
 			my_inputManager.setMousePosOld(my_inputManager.GetMousePosNew());
+			my_inputManager.SetMousePosChanged(false);
 		}
 
 	}
