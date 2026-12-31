@@ -4,8 +4,8 @@
 #include <memory>
 namespace my_eng {
 	//This class represents the player, complete with mouse and keyboard controls
-	class playerControllerComponent : public Component {
-		COMPONENT(playerControllerComponent)
+	class PlayerControllerComponent: public Component{
+		COMPONENT(PlayerControllerComponent)
 	public:
 		void Update(float deltaTime) override;
 		void Init() override;

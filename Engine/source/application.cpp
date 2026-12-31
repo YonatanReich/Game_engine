@@ -8,4 +8,9 @@ namespace my_eng {
 	bool Application::NeedsToBeClosed() const {
 		return m_needsToBeClosed;
 	}
+
+	 void Application::RegisterTypes() {
+
+	}
+
 }

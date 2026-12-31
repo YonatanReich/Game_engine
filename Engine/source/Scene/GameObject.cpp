@@ -79,6 +79,52 @@ namespace my_eng{
 		const glm::vec3& GameObject::GetPos() const {
 			return my_position;
 		}
+
+        void GameObject::SetWorldPos(const glm::vec3& pos) {
+            if (my_parent) {
+                //Get the parents location, orienation and scale
+                glm::mat4 parentWorld = my_parent->GetWorldTransform();
+                glm::mat4 invParentWorld = glm::inverse(parentWorld);
+                glm::vec4 localPos = invParentWorld * glm::vec4(pos, 1.0f);
+                SetPos(glm::vec3(localPos) / localPos.w);
+            }
+            else {
+                SetPos(pos);
+            }
+
+        }
+
+        glm::quat GameObject::GetWorldRot() const {
+            if (my_parent) {
+                return my_parent->GetWorldRot() * my_rotation;
+            }
+            else {
+                return my_rotation;
+            }
+        }
+
+
+        void GameObject::SetWorldRot(const glm::quat& rot) {
+            if (my_parent) {
+                // The parent's total rotation in the world
+                glm::quat parentWorldRot = my_parent->GetWorldRot();
+
+                // The opposite turn: undoes the parent's rotation
+                glm::quat invParentWorldRot = glm::inverse(parentWorldRot);
+
+                // world = parent * local, so local = inverse(parent) * world
+                // Order matters: the inverse must be on the left
+                glm::quat newLocalRot = invParentWorldRot * rot;
+
+                SetRot(newLocalRot);
+            }
+            else {
+                // No parent: local and world rotation are the same
+                SetRot(rot);
+            }
+        }
+
+
 		void GameObject::SetPos(const glm::vec3& pos) {
 			my_position = pos;
 		}

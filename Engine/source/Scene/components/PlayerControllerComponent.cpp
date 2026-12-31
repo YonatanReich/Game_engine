@@ -7,7 +7,7 @@
 namespace my_eng {
 
 	void playerControllerComponent::Init() {
-		my_kinematicController = std::make_unique<KinematicCharacterController>(0.4f,10.2f);
+		my_kinematicController = std::make_unique<KinematicCharacterController>(0.4f,1.2f);
 	}
 
 	//Update the player character movement and rotation

@@ -45,7 +45,7 @@ namespace my_eng {
 
         // Sets the fall acceleration AND the up direction (opposite of gravity).
         my_controller->setGravity(world->getGravity());
-
+        my_ghost->setWorldTransform(start);
         // Make the ghost collidable. Group: what I am. Mask: what I collide with.
         // Here: a character that hits everything except sensor triggers.
         world->addCollisionObject(my_ghost.get(), btBroadphaseProxy::CharacterFilter,

@@ -23,4 +23,13 @@ namespace my_eng {
 		auto& renderQueue = Engine::getInstance().GetRenderQueue();
 		renderQueue.Submit(command);
 	}
+
+	void MeshComponent::SetMat(std::shared_ptr<Material>& material) {
+		my_mat = material;
+	}
+
+	void MeshComponent::SetMesh(std::shared_ptr<Mesh>& mesh) {
+		my_mesh = mesh;
+	}
+
 }

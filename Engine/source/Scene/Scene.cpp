@@ -2,8 +2,25 @@
 #include "Scene/GameObject.h"
 #include "Scene/components/LightComponent.h"
 #include<string>
-
+#include "Scene/components/MeshComponent.h"
+#include "Scene/components/CameraComponent.h"
+#include "Scene/components/LightComponent.h"
+#include "Scene/components/PhysicsComponent.h"
+#include "Scene/components/PlayerControllerComponent.h"
+#include "Scene/components/AnimationComponent.h"
+#include <Engine.h>
 namespace my_eng {
+
+	void Scene::RegisterTypes() {
+		AnimationComponent::Register();
+		CameraComponent::Register();
+		MeshComponent::Register();
+		PhysicsComponent::Register();
+		PlayerControllerComponent::Register();
+		LightComponent::Register();
+	}
+
+
 	void Scene::Update(float deltaTime) {
 		for (auto it = my_objects.begin(); it != my_objects.end();) {
 			if ((*it)->IsAlive()) {
@@ -112,6 +129,87 @@ namespace my_eng {
 			}
 		}
 	}
+
+	std::shared_ptr<Scene> Scene::Load(const std::string& path) {
+		//Read file contents
+		const std::string contents = Engine::getInstance().GetFileSys().LoadAssetFileText(path);
+		if (contents.empty()) {
+			return nullptr;
+		}
+
+		auto json = nlohmann::json::parse(contents);
+		if (json.empty()) {
+			return nullptr;
+		}
+		//Scenes are stored in json (for now)
+		auto res = std::make_shared<Scene>();
+		const std::string sceneName = json.value("name","noname");
+		
+		if (json.contains("objects") && json["objects"].is_array()) {
+			const auto& objects = json["objects"];
+			for (const auto& obj : objects) {
+				res->LoadObject(obj, nullptr);
+			}
+		}
+		return res;
+	 }
+
+	void Scene::LoadObject(const nlohmann::json& jsonObj, GameObject* parent) {
+		const std::string name = jsonObj.value("name", "Object");
+		GameObject* GameObj = nullptr;
+		if (jsonObj.contains("type")) {
+			const std::string type = jsonObj.value("type", "");
+		}
+		else {
+			GameObj = CreateGameObject(name, parent);
+		}
+		if (!GameObj) {
+			return;
+		}
+		// Read transforms
+		if (jsonObj.contains("position")) {
+			auto posObj = jsonObj["position"];
+			glm::vec3 pos;
+			pos.x = posObj.value("x", 0.0f);
+			pos.y = posObj.value("y", 0.0f);
+			pos.z = posObj.value("z", 0.0f);
+			GameObj->SetPos(pos);
+		}
+
+		if (jsonObj.contains("rotation")) {
+			auto rotObj = jsonObj["rotation"];
+			glm::quat rot;
+			rot.x = rotObj.value("x", 0.0f);
+			rot.y = rotObj.value("y", 0.0f);
+			rot.z = rotObj.value("z", 0.0f);
+			rot.w = rotObj.value("w", 1.0f);
+
+			GameObj->SetRot(rot);
+		}
+
+		if (jsonObj.contains("scale")) {
+			auto scaleObj = jsonObj["scale"];
+			glm::vec3 scale;
+			scale.x = scaleObj.value("x", 0.0f);
+			scale.y = scaleObj.value("y", 0.0f);
+			scale.z = scaleObj.value("z", 0.0f);
+			GameObj->SetScale(scale);
+		}
+
+		if (jsonObj.contains("components") && jsonObj["components"].is_array()) {
+			const auto& components = jsonObj["components"];
+			for (auto& comp : components) {
+				const std::string type = comp.value("type", "");
+				Component* component = ComponentFactory::GetInstance().CreateComponent(type);
+				if (component) {
+					component->LoadProperties(comp);
+					GameObj->AddComponent(component);
+				}
+			}
+		}
+	}
+
+
 
 
 }

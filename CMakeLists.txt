@@ -22,7 +22,7 @@ add_subdirectory(Engine "${CMAKE_CURRENT_BINARY_DIR}/engine_build")
 include_directories(Engine/source)
 # Link engine lib
 include_directories(Engine/thirdparty/stb_image)
-
+include_directories(engine/thirdparty/json)
 target_link_libraries(${PROJECT_NAME}
 Engine
 )

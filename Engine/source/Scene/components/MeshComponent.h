@@ -9,7 +9,10 @@ namespace my_eng {
 		COMPONENT(MeshComponent)
 
 	public:
+		MeshComponent() = default;
 		MeshComponent(std::shared_ptr<Material>& material, std::shared_ptr<Mesh>& mesh);
+		void SetMat(std::shared_ptr<Material>& material);
+		void SetMesh(std::shared_ptr<Mesh>& mesh);
 		void Update(float deltaTime) override;
 	private:
 		std::shared_ptr<Material> my_mat;

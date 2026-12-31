@@ -41,8 +41,12 @@ namespace my_eng {
 
 		const glm::vec3& GetPos() const;
 		void SetPos(const glm::vec3& pos);
+		void SetWorldPos(const glm::vec3& pos);
+		glm::vec3 GetWorldPos();
 		glm::vec3 GetWorldPosition() const;
 		const glm::quat& GetRot() const;
+		glm::quat GetWorldRot() const;
+		void SetWorldRot(const glm::quat& rot);
 		void SetRot(const glm::quat& rot);
 
 		const glm::vec3& GetScale() const;
@@ -54,6 +58,8 @@ namespace my_eng {
 
 		void SetActive(bool active);
 		bool IsActive();
+
+
 
 
 	protected:

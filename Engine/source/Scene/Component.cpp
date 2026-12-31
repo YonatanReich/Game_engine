@@ -8,4 +8,13 @@ namespace my_eng {
 		return my_owner;
 	}
 
+	ComponentFactory& ComponentFactory::GetInstance() {
+		static ComponentFactory instance;
+		return instance;
+	 }
+
+	void LoadProperties(const nlohmann::json& json) {
+
+	 }
+
 }

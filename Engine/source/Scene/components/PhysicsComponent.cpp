@@ -12,7 +12,7 @@ namespace my_eng {
 			return;
 		}
 		const auto pos = my_owner->GetWorldPosition();
-		const auto rot = my_owner->GetRot();
+		const auto rot = my_owner->GetWorldRot();
 
 		my_rigidBody->SetPos(pos);
 		my_rigidBody->SetRot(rot);
@@ -24,10 +24,14 @@ namespace my_eng {
 			return;
 		}
 		if (my_rigidBody->GetType() == BodyType::Dynamic) {
-			my_owner->SetPos(my_rigidBody->GetPos());
-			my_owner->SetRot(my_rigidBody->GetRot());
+			my_owner->SetWorldPos(my_rigidBody->GetPos());
+			my_owner->SetWorldRot(my_rigidBody->GetRot());
 		}
 
+	}
+
+	void PhysicsComponent::SetRigidBody(const std::shared_ptr<RigidBody>& body) {
+		my_rigidBody = body;
 	}
 
 

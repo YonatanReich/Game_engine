@@ -47,6 +47,9 @@ namespace my_eng {
 			return false;
 		}
 
+		Scene::RegisterTypes();
+		my_application->RegisterTypes();
+
 		if (!glfwInit()) {
 			return false;
 		}

@@ -4,10 +4,12 @@
 #include<string>
 #include<memory>
 #include "Common.h"
+#include <nlohmann/json.hpp>
 namespace my_eng{
 	class GameObject;
 	class Scene {
 	public:
+		static void RegisterTypes();
 		void Update(float deltaTime);
 		void Clear();
 		GameObject* CreateGameObject(const std::string& name, GameObject* parent = nullptr);
@@ -25,9 +27,11 @@ namespace my_eng{
 
 		std::vector<LightData> CollectLights();
 
+		static std::shared_ptr<Scene> Load(const std::string& path);
+
 	private:
 		void CollectLightRecurse(GameObject* obj, std::vector<LightData>& out);
-
+		void LoadObject(const nlohmann::json& jsonObj, GameObject* parent);
 
 	private:
 		std::vector<std::unique_ptr<GameObject>> my_objects;

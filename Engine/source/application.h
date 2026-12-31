@@ -5,6 +5,7 @@ namespace my_eng {
 	public:
 		virtual bool Init() = 0;
 		//deltaTime in seconds
+		virtual void RegisterTypes();
 		virtual void update(float deltaTime) = 0;
 		virtual void Destroy() = 0;
 
